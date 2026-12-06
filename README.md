@@ -51,6 +51,7 @@ that can be picked apart and re-applied. It bundles together:
 |:---|:---|
 | 🌐 Click through the audit workflow in your browser | [Live interactive site](https://qingjingchen.github.io/Heart/interactive/) |
 | 🩺 Audit one benchmark by hand | [`docs/05_guidebook_workflow.md`](docs/05_guidebook_workflow.md) (4-step workflow) |
+| 🔁 Reuse a benchmark's annotated items for a new task or context, with an LLM drafting and humans signing off (optional local app) | [`demo/adaptation_assistant/`](demo/adaptation_assistant/) |
 | 📊 Get the raw data | [`codebook/benchmarks.csv`](codebook/) |
 | 🔗 Look up a benchmark's paper / code / dataset mirror | [`datasets/sources.md`](datasets/sources.md) |
 | 🔬 Inspect anonymized expert validation results | [`survey/results/`](survey/results/) |

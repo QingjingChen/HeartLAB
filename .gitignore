@@ -32,3 +32,7 @@ venv/
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+
+# local model endpoints for the adaptation assistant (may name private hosts)
+demo/adaptation_assistant/models.json
+__pycache__/

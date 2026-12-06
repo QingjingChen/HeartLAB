@@ -1,0 +1,4 @@
+[
+  {"name": "Local vLLM · my-finetuned-model", "url": "http://localhost:8000/v1", "model": "my-finetuned-model", "key_env": "LOCAL_LLM_KEY"},
+  {"name": "OpenAI-compatible provider", "url": "https://api.example.com/v1", "model": "model-name", "key_env": "PROVIDER_API_KEY"}
+]
