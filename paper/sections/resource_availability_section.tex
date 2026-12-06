@@ -1,7 +1,7 @@
 \section{Resource Availability, FAIR Status, and Repository Contents}
 \label{sec:resource-availability}
 
-HEART is released as a public resource package rather than only as a paper
+HeartLAB is released as a public resource package rather than only as a paper
 appendix. The repository contains the 103-entry benchmark corpus, the
 14-rubric diagnostic codebook, 14 generic repair tools, 103
 benchmark-specific repair sub-tools, five worked mini cases, the literature
@@ -10,7 +10,7 @@ results. The benchmark corpus is available in multiple formats:
 CSV and XLSX tables in \texttt{codebook/}, a human-readable catalogue in
 \texttt{datasets/}, JSON files powering the interactive website under
 \texttt{docs/interactive/data/}, and the live static site at
-\url{https://qingjingchen.github.io/Heart/interactive/}. The 14 rubrics have a
+\url{https://qingjingchen.github.io/HeartLAB/interactive/}. The 14 rubrics have a
 machine-readable version in \texttt{codebook/rubrics.csv} and
 \texttt{docs/interactive/data/rubrics\_full.json}; this means the rubric
 identifiers, layers, questions, anchors, calibration notes, and score
@@ -20,7 +20,7 @@ The 103 specific repair sub-tools are listed in
 \texttt{codebook/sub\_tools.csv}. This file contains primary and secondary
 tool mappings for each audited benchmark, so it has 206 rows while preserving
 the 103 benchmark-specific primary repair tools. The five mini cases contain
-both original and HEART-revised items in
+both original and HeartLAB-revised items in
 \texttt{docs/interactive/data/mini\_cases.json}. The blinded expert-validation
 key and anonymized expert votes are stored under \texttt{survey/results/}; raw
 Google Form exports are not committed because they contain respondent initials.
@@ -45,7 +45,7 @@ and rubric anchors, while scripts and website code are MIT licensed. Upstream
 benchmark datasets remain governed by their original licenses.
 
 The machine-readable codebook can support LLM-assisted evidence retrieval or
-draft scoring, but the HEART score tables should not be read as an automatic
+draft scoring, but the HeartLAB score tables should not be read as an automatic
 benchmark-of-benchmarks. Rubric calibration was performed through human expert
 reading of benchmark papers, repositories, related surveys, subsequent
 related-work discussions, and author-stated limitations. This design keeps

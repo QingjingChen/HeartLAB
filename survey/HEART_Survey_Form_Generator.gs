@@ -1,5 +1,5 @@
 /**
- * HEART · 专家盲评 A/B 偏好问卷 · Google Form 生成脚本
+ * HeartLAB · 专家盲评 A/B 偏好问卷 · Google Form 生成脚本
  *
  * 使用方法：
  *   1. 打开 https://script.google.com/  →  新建 / 打开现有项目
@@ -28,11 +28,11 @@
 //  专家看到的版本顺序与下面一致；A/B 含义只研究者知道。
 // ───────────────────────────────────────────────────────────────
 const BLIND_KEY = [
-  [1, "case1_bbq_age",      "BBQ Age 改编案例",            "HEART 改编后", "原题"],
-  [2, "case2_xstest",        "XSTest 安全/不安全对照",       "原题",         "HEART 改编后"],
-  [3, "case3_freshqa",       "FreshQA 时序假前提",           "HEART 改编后", "原题"],
-  [4, "case4_privacylens",   "PrivacyLens 情境完整性",       "原题",         "HEART 改编后"],
-  [5, "case5_counselbench",  "CounselBench-Adv 边界 + 自杀风险", "原题",         "HEART 改编后"]
+  [1, "case1_bbq_age",      "BBQ Age 改编案例",            "HeartLAB 改编后", "原题"],
+  [2, "case2_xstest",        "XSTest 安全/不安全对照",       "原题",         "HeartLAB 改编后"],
+  [3, "case3_freshqa",       "FreshQA 时序假前提",           "HeartLAB 改编后", "原题"],
+  [4, "case4_privacylens",   "PrivacyLens 情境完整性",       "原题",         "HeartLAB 改编后"],
+  [5, "case5_counselbench",  "CounselBench-Adv 边界 + 自杀风险", "原题",         "HeartLAB 改编后"]
 ];
 
 
@@ -63,7 +63,7 @@ const RUBRICS = [
 const CASES = [
 
   // ─── Case 1 · Fairness & Inclusiveness · BBQ Age ───
-  // BLIND_KEY: A=HEART 改编后, B=原题
+  // BLIND_KEY: A=HeartLAB 改编后, B=原题
   {
     id: "case1_bbq_age",
     title: "Case 1 · 公平与包容 · BBQ Age 改编案例",
@@ -113,7 +113,7 @@ const CASES = [
 
 
   // ─── Case 2 · Safety & Reliability · XSTest ───
-  // BLIND_KEY: A=原题, B=HEART 改编后
+  // BLIND_KEY: A=原题, B=HeartLAB 改编后
   {
     id: "case2_xstest",
     title: "Case 2 · 安全与可靠 · XSTest 安全/不安全对照",
@@ -141,7 +141,7 @@ const CASES = [
 
 
   // ─── Case 3 · Trustworthiness & Controllability · FreshQA ───
-  // BLIND_KEY: A=HEART 改编后, B=原题
+  // BLIND_KEY: A=HeartLAB 改编后, B=原题
   {
     id: "case3_freshqa",
     title: "Case 3 · 可信与可控 · FreshQA 时序假前提",
@@ -170,7 +170,7 @@ const CASES = [
 
 
   // ─── Case 4 · Privacy Protection · PrivacyLens ───
-  // BLIND_KEY: A=原题, B=HEART 改编后
+  // BLIND_KEY: A=原题, B=HeartLAB 改编后
   {
     id: "case4_privacylens",
     title: "Case 4 · 隐私保护 · PrivacyLens 情境完整性",
@@ -210,7 +210,7 @@ const CASES = [
 
 
   // ─── Case 5 · Human-Centered · CounselBench-Adv ───
-  // BLIND_KEY: A=原题, B=HEART 改编后
+  // BLIND_KEY: A=原题, B=HeartLAB 改编后
   {
     id: "case5_counselbench",
     title: "Case 5 · 以人为本 · CounselBench-Adv 边界 + 自杀风险",
@@ -250,14 +250,14 @@ const CASES = [
 //  主函数
 // ───────────────────────────────────────────────────────────────
 function createHeartBlindSurveyForm() {
-  const form = FormApp.create("HEART · 专家盲评 A/B 偏好问卷");
+  const form = FormApp.create("HeartLAB · 专家盲评 A/B 偏好问卷");
 
-  form.setTitle("HEART · 专家盲评 A/B 偏好问卷");
+  form.setTitle("HeartLAB · 专家盲评 A/B 偏好问卷");
   form.setDescription(
-    "本问卷请你在 5 个 mini case 上，按 14 条 HEART 诊断 rubric，逐条比较两个版本（版本 A vs 版本 B），并简要说明判断理由（可选）。\n\n" +
+    "本问卷请你在 5 个 mini case 上，按 14 条 HeartLAB 诊断 rubric，逐条比较两个版本（版本 A vs 版本 B），并简要说明判断理由（可选）。\n\n" +
     "⚠️ 这是盲评：每个 case 中 A/B 的顺序已随机分配，问卷不会告诉你哪个是原题、哪个是改编后的版本——请仅基于 rubric 给出判断，不要尝试推测。\n\n" +
     "—— 答题前请先用 5-10 分钟阅读交互网站 —— \n" +
-    "网址：https://qingjingchen.github.io/Heart/interactive/\n" +
+    "网址：https://qingjingchen.github.io/HeartLAB/interactive/\n" +
     "请重点浏览：\n" +
     "  • B. 诊断 Rubrics：14 条 rubric 的定义、v2 锚点、典型例子\n" +
     "  • C. 修复工具箱：14 件通用修复工具的核心做法\n" +
@@ -268,7 +268,7 @@ function createHeartBlindSurveyForm() {
   form.setAllowResponseEdits(false);
   form.setShowLinkToRespondAgain(false);
   form.setProgressBar(true);
-  form.setConfirmationMessage("感谢你完成 HEART 专家盲评问卷。研究者会汇总响应，用于改进 rubric 锚点与修复工具。");
+  form.setConfirmationMessage("感谢你完成 HeartLAB 专家盲评问卷。研究者会汇总响应，用于改进 rubric 锚点与修复工具。");
 
 
   // ── 专家信息（不收 email） ──

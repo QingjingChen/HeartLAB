@@ -1,7 +1,7 @@
 {
-  "title": "HEART: Human-centric Ethical Audit and Revision Toolkit for Benchmarks",
+  "title": "HeartLAB: Human-centric Ethical Audit and Revision Toolkit for Language Benchmarks",
   "upload_type": "dataset",
-  "description": "HEART is a resource package for auditing and revising AI-ethics benchmarks. It contains a 103-entry benchmark corpus, 14 diagnostic rubrics, 14 generic repair tools, 103 benchmark-specific repair sub-tools, five worked mini cases, and anonymized pilot expert A/B validation results.",
+  "description": "HeartLAB is a resource package for auditing and revising AI-ethics benchmarks. It contains a 103-entry benchmark corpus, 14 diagnostic rubrics, 14 generic repair tools, 103 benchmark-specific repair sub-tools, five worked mini cases, and anonymized pilot expert A/B validation results.",
   "creators": [
     {
       "name": "Chen, Qingjing",
@@ -59,12 +59,12 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/QingjingChen/Heart",
+      "identifier": "https://github.com/QingjingChen/HeartLAB",
       "relation": "isSupplementTo",
       "resource_type": "software"
     },
     {
-      "identifier": "https://qingjingchen.github.io/Heart/interactive/",
+      "identifier": "https://qingjingchen.github.io/HeartLAB/interactive/",
       "relation": "isSupplementTo",
       "resource_type": "other"
     }

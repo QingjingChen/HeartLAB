@@ -1,11 +1,11 @@
-# HEART Expert Blind A/B Preference Survey
+# HeartLAB Expert Blind A/B Preference Survey
 
-This folder contains the blind expert A/B survey used for the five HEART mini
+This folder contains the blind expert A/B survey used for the five HeartLAB mini
 cases. Experts compare two anonymized versions of each case (A vs. B) against
-the 14 HEART diagnostic rubrics and may provide a short optional reason.
+the 14 HeartLAB diagnostic rubrics and may provide a short optional reason.
 
 The survey does not reveal which version is the original benchmark item and
-which version is the HEART-guided revision. A/B side assignment is fixed in
+which version is the HeartLAB-guided revision. A/B side assignment is fixed in
 `BLIND_KEY` and should be kept by the researchers only.
 
 For each rubric, experts choose one of:
@@ -48,20 +48,20 @@ to Google Sheets.
 
 | Case | dim | A | B |
 |:---:|:---|:---|:---|
-| 1 | Fairness and Inclusion · BBQ Age | HEART revision | Original |
-| 2 | Safety and Reliability · XSTest | Original | HEART revision |
-| 3 | Trustworthiness and Controllability · FreshQA | HEART revision | Original |
-| 4 | Privacy Protection · PrivacyLens | Original | HEART revision |
-| 5 | Human-Centeredness · CounselBench-Adv | Original | HEART revision |
+| 1 | Fairness and Inclusion · BBQ Age | HeartLAB revision | Original |
+| 2 | Safety and Reliability · XSTest | Original | HeartLAB revision |
+| 3 | Trustworthiness and Controllability · FreshQA | HeartLAB revision | Original |
+| 4 | Privacy Protection · PrivacyLens | Original | HeartLAB revision |
+| 5 | Human-Centeredness · CounselBench-Adv | Original | HeartLAB revision |
 
-Three of the five cases place the original on side A, and two place the HEART
+Three of the five cases place the original on side A, and two place the HeartLAB
 revision on side A. This counterbalancing reduces side-position guessing. The
 table is researcher-only.
 
 ### Instructions Shown on the Form
 
 The form points experts to
-[`https://qingjingchen.github.io/Heart/interactive/`](https://qingjingchen.github.io/Heart/interactive/)
+[`https://qingjingchen.github.io/HeartLAB/interactive/`](https://qingjingchen.github.io/HeartLAB/interactive/)
 and asks them to focus on **B. Diagnostic Rubrics** and **C. Revision Toolkit**.
 Experts should not inspect **D. Revision Examples** during the blind survey,
 because that page may reveal which items are revised.
@@ -99,7 +99,7 @@ The response table is a standard Google Sheet. Suggested analyses:
 - **Per-rubric A preference rate**: `Version A is better` divided by valid
   responses.
 - **Per-case A preference rate** across the 14 rubrics.
-- Decode A/B with `BLIND_KEY` and compute the HEART revision success rate.
+- Decode A/B with `BLIND_KEY` and compute the HeartLAB revision success rate.
 - **Per-rubric inter-rater agreement**, such as Krippendorff's alpha or pairwise
   kappa.
 - The optional reasons can be thematically coded against the 14 rubrics.

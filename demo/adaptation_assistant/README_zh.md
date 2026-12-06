@@ -1,6 +1,6 @@
-# HEART Benchmark Auditor — demo
+# HeartLAB Benchmark Auditor — demo
 
-一个可现场操作的研究原型：把 HEART 的 5 维度 / 14 rubrics / 103 benchmark 元评审，
+一个可现场操作的研究原型：把 HeartLAB 的 5 维度 / 14 rubrics / 103 benchmark 元评审，
 接成一个专家可以真正走完的审计闭环。
 
 ```
@@ -34,7 +34,7 @@ python3 tests/smoke_test.py
 以及专家的接受 / 修改 / 拒绝与理由。修改与拒绝强制填写理由。
 支持「补充材料并重新扫描」：上传论文 PDF 后重扫，已确认的判定保留。
 
-**③ Revision Report** — 触发的 rubric → 推荐的 HEART Workbox 工具（映射取自
+**③ Revision Report** — 触发的 rubric → 推荐的 HeartLAB Workbox 工具（映射取自
 `tools.csv` 的 `core_rubrics_lifted`，非临时编造）→ 逐条修订方案 → 题项改编对照
 （原始题 vs 改编草案）→ 版本记录 → 导出 Markdown / HTML（可打印为 PDF）/ JSON / CSV。
 
@@ -42,7 +42,7 @@ python3 tests/smoke_test.py
 
 核心思想：**复用已有 benchmark 里标注好的数据资源，按自己的目标任务修正**，而不是挑原 benchmark 的错。
 
-- **④ 单条**：选 benchmark → 填目标语境与目标任务 → 粘贴一道原始题（含原标注）→ 用 HEART 网站上的改编 prompt
+- **④ 单条**：选 benchmark → 填目标语境与目标任务 → 粘贴一道原始题（含原标注）→ 用 HeartLAB 网站上的改编 prompt
   （`benchmarks.csv` 的 `adaptation_prompt_zh`；换了工具则按同一模板重组）生成草稿 → 草稿说明复用决定
   （reuse / remap / reannotate / exclude）与每个原标注字段的去向（kept / mapped / new / dropped）→
   人工复核清单（来自 `tools.csv` 的 `needs_human` 拆成的原子检查项 + 通用项 + 每条规范来源 + 模型提出的项 + 逐题）→
@@ -74,14 +74,14 @@ python3 tests/smoke_test.py
   这不等同于该 benchmark 一定缺少该属性，由专家判断是 benchmark 弱还是材料薄。
 - **不认证**：ERS 是可解释的加权证据缺口读数（层权重在侧栏可调），只给描述性区间，
   不设通过/不通过阈值。
-- **不自证**：benchmark card 中回显 HEART 自己 rubric / 工具名称的分节被排除在文本
+- **不自证**：benchmark card 中回显 HeartLAB 自己 rubric / 工具名称的分节被排除在文本
   扫描之外，避免用我们的元数据给 benchmark「刷分」。
 
 ## 数据来源
 
 | 文件 | 来源 |
 |---|---|
-| `data/rubrics.csv` | HEART 公开资源包 `codebook/rubrics.csv`（14 rubrics、0-5 锚点、103 篇分数分布与均值） |
+| `data/rubrics.csv` | HeartLAB 公开资源包 `codebook/rubrics.csv`（14 rubrics、0-5 锚点、103 篇分数分布与均值） |
 | `data/benchmarks.csv` | `codebook/benchmarks.csv`（103 条，含维度、专家标签、双专家标注、论文/代码链接、主次工具、改编 prompt 与示例） |
 | `data/tools.csv` | `codebook/tools.csv`（14 个 workbox 工具，含 `core_rubrics_lifted` 映射、可自动化/需人工/局限） |
 | `data/sources.md` | `datasets/sources.md` |

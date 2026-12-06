@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — 2026-12-06
+
+- Renamed the resource from HEART to HeartLAB (Human-centric Ethical Audit &
+  Revision Toolkit for Language Benchmarks). The repository moved to
+  `QingjingChen/HeartLAB` and the site to <https://qingjingchen.github.io/HeartLAB/interactive/>.
+  Entries below keep the old name.
+
 ## v0.1.0 — 2026-06-06
 
 Initial public resource package for review.

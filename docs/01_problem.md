@@ -35,9 +35,9 @@ When ethics benchmarks are treated as a leaderboard, three things break:
    factuality benchmark in 2026 mostly measures whether a model has seen the
    test set, not whether it is factual.
 
-## What HEART does instead
+## What HeartLAB does instead
 
-HEART **changes the unit of contribution**. We do not rank benchmarks. We do
+HeartLAB **changes the unit of contribution**. We do not rank benchmarks. We do
 not propose a universal gold standard. Instead:
 
 - Every benchmark is treated as a **bundle of reusable tools** — a dataset

@@ -1,6 +1,6 @@
 # Benchmark Source Index
 
-For each of the 103 benchmark entries in the HEART v0.1.0 meta-review, this
+For each of the 103 benchmark entries in the HeartLAB v0.1.0 meta-review, this
 page lists:
 
 - **Paper** — link to the original paper (arXiv / ACL Anthology / DOI)

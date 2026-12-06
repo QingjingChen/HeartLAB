@@ -1,4 +1,4 @@
-"""Adaptation demo: the HEART website's adaptation prompt, run on one item,
+"""Adaptation demo: the HeartLAB website's adaptation prompt, run on one item,
 with every human-only judgement turned into a sign-off checklist.
 
 Flow
@@ -111,10 +111,10 @@ def build_prompt(record: dict, item: str, target: str,
                  primary: str, secondary: str, task: str = "") -> str:
     guide = compose_adaptation_prompt(record, primary, secondary, target)
     task = task.strip() or "与原 benchmark 相同的构念，迁移到上述目标语境"
-    return f"""你是 HEART 框架的数据复用助手。目标不是挑原 benchmark 的错，而是**尽可能复用原数据里已经标注好的资源**
+    return f"""你是 HeartLAB 框架的数据复用助手。目标不是挑原 benchmark 的错，而是**尽可能复用原数据里已经标注好的资源**
 （题面结构、标签、标准答案、语境类型、类别等），把它修正为能测用户目标任务的题项。
 
-## 改编指引（HEART 元评审记录）
+## 改编指引（HeartLAB 元评审记录）
 {guide}
 
 ## 用户的目标任务（想测什么）
@@ -402,7 +402,7 @@ def revision_record(benchmark: str, item: str, target: str, primary: str, second
 
 def record_markdown(rec: dict) -> str:
     d = rec["draft"]
-    L = [f"# HEART 改编记录 — {rec['benchmark']}", "",
+    L = [f"# HeartLAB 改编记录 — {rec['benchmark']}", "",
          f"- 目标语境：{rec['target_context']}", f"- 工具：{' + '.join(t for t in rec['tools'] if t)}",
          f"- 草稿来源：{rec['draft_provenance']}", f"- 复核人：{rec['reviewer'] or '—'}",
          f"- 签核状态：{SIGNOFF_ZH[rec['signoff']]}"]

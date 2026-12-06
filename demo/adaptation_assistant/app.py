@@ -1,4 +1,4 @@
-"""HEART Benchmark Auditor — demo application.
+"""HeartLAB Benchmark Auditor — demo application.
 
 Closed loop: pick a benchmark (or upload material) -> read the risk profile ->
 inspect the evidence behind every rubric score -> accept / modify / reject as an
@@ -30,7 +30,7 @@ from heart import repair as P
 from heart import report as RPT
 from heart.rubrics import LAYER_WEIGHTS, LAYER_ZH
 
-st.set_page_config(page_title="HEART Benchmark Auditor",
+st.set_page_config(page_title="HeartLAB Benchmark Auditor",
                    page_icon="🫀", layout="wide")
 
 PAGES = ["① Benchmark Explorer", "② Audit Workspace", "③ Revision Report", "④ 改编 Demo", "⑤ 批量复用"]
@@ -78,7 +78,7 @@ def start_audit(material: D.Material) -> None:
     st.session_state.material = material
     st.session_state.findings = E.audit(material)
     st.session_state.session = {
-        "id": f"HEART-{datetime.now():%Y%m%d}-{uuid.uuid4().hex[:6]}",
+        "id": f"HeartLAB-{datetime.now():%Y%m%d}-{uuid.uuid4().hex[:6]}",
         "material_title": material.title,
         "origin": material.origin,
         "lang": st.session_state.lang,
@@ -105,7 +105,7 @@ def page_explorer() -> None:
     rubrics = D.load_rubrics()
     samples = D.load_item_samples()
 
-    st.title("🫀 HEART Benchmark Auditor")
+    st.title("🫀 HeartLAB Benchmark Auditor")
     st.caption("Policy-aligned auditing of AI ethics benchmarks · 5 维度 · 14 rubrics · "
                "103 已元评审 benchmark · 证据可追溯 · 专家在环")
 
@@ -116,7 +116,7 @@ def page_explorer() -> None:
     c4.metric("With local item samples", len(samples))
 
     st.subheader("语料层面的风险分布（103 篇实测数据）")
-    st.caption("下面是 HEART 元评审在 103 篇 benchmark 论文上的真实评分均值。"
+    st.caption("下面是 HeartLAB 元评审在 103 篇 benchmark 论文上的真实评分均值。"
                "R12（防污染/防刷榜）与 R14（维护与更新治理）在整个语料中系统性缺失 —— "
                "这正是“借用并修复”而非“排行榜”立场的依据。")
     dist = rubrics[["code", "name_en", "name_zh", "layer", "mean", "score_distribution"]].copy()
@@ -408,7 +408,7 @@ def page_report() -> None:
     else:
         st.success("没有 rubric 被触发：在当前材料下未发现需要修订的项。")
 
-    st.subheader("2. 推荐的 HEART Workbox 工具")
+    st.subheader("2. 推荐的 HeartLAB Workbox 工具")
     for tool in tools:
         mark = " ·（元评审为该 benchmark 指派）" if tool.assigned_in_codebook else ""
         with st.expander(f"{tool.tool_id} · {tool.name_en} / {tool.name_zh} — "
@@ -421,7 +421,7 @@ def page_report() -> None:
             st.caption(f"边界与局限：{tool.limitations}")
 
     if record and str(record.get("adaptation_prompt_zh", "")).strip():
-        st.subheader("3. 该 benchmark 的改编指引（来自 HEART 元评审记录）")
+        st.subheader("3. 该 benchmark 的改编指引（来自 HeartLAB 元评审记录）")
         lang_key = "adaptation_prompt_zh" if st.session_state.lang == "zh" else "adaptation_prompt_en"
         ex_key = "adaptation_example_zh" if st.session_state.lang == "zh" else "adaptation_example_en"
         st.markdown(record[lang_key])
@@ -514,7 +514,7 @@ def _draft_view(d: dict) -> None:
 
 def page_adapt() -> None:
     st.title("④ 改编 Demo")
-    st.caption("复用一道已标注的原始题：用 HEART 网站上的改编 prompt，把它修正为能测你的目标任务的题项，"
+    st.caption("复用一道已标注的原始题：用 HeartLAB 网站上的改编 prompt，把它修正为能测你的目标任务的题项，"
                "并说明原标注哪些保留、哪些映射、哪些需新标注。需要人类专家判断的地方变成复核清单，全部勾选并署名后才算签核。")
 
     bms = D.load_benchmarks()
@@ -813,7 +813,7 @@ def main() -> None:
         st.session_state["pending_page"] = None
 
     with st.sidebar:
-        st.markdown("### 🫀 HEART Auditor")
+        st.markdown("### 🫀 HeartLAB Auditor")
         st.radio("流程", PAGES, key="nav_radio")
         st.text_input("专家署名", key="expert", placeholder="用于记录判定归属")
         st.radio("材料语言", ["en", "zh"], key="lang", horizontal=True,
@@ -834,7 +834,7 @@ def main() -> None:
                                            key=f"w_{layer}")
             st.session_state.weights = weights
             st.caption("权重可调，说明 ERS 是可解释的加权读数，而非固定阈值。")
-        st.caption("数据来源：HEART 公开资源包 codebook（rubrics / benchmarks / tools）"
+        st.caption("数据来源：HeartLAB 公开资源包 codebook（rubrics / benchmarks / tools）"
                    "与本仓库本地镜像的 benchmark 数据。")
 
     page = st.session_state.nav_radio

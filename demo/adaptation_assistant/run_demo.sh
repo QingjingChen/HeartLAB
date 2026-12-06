@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Launch the HEART Benchmark Auditor demo.
+# Launch the HeartLAB Benchmark Auditor demo.
 set -euo pipefail
 cd "$(dirname "$0")"
 

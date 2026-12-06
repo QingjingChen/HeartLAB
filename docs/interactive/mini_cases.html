@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HEART Mini Cases — 5 real-data adaptation examples</title>
+<title>HeartLAB Mini Cases — 5 real-data adaptation examples</title>
 <link rel="stylesheet" href="assets/main.css">
 <script src="assets/lang.js"></script>
 <style>
@@ -477,8 +477,8 @@
 </head>
 <body>
 <header>
-  <h1><span class="lang-en">HEART Mini Cases — 5 Worked Adaptation Examples from Public Benchmark Items</span><span class="lang-zh">HEART Mini Cases — 5 个公开 benchmark 题项的改编工作样例</span></h1>
-  <div class="subtitle"><span class="lang-en">Each case pulls a single real ID-tagged sample from a public benchmark, shows the before/after revision, and lists the HEART tools, operations and rubrics involved.</span><span class="lang-zh">每个 case 都从真实公开 benchmark 抽取一条带 ID 的样本，标注改编前/后的对照，并指明用到的 HEART 工具、操作和提升的 rubric。</span></div>
+  <h1><span class="lang-en">HeartLAB Mini Cases — 5 Worked Adaptation Examples from Public Benchmark Items</span><span class="lang-zh">HeartLAB Mini Cases — 5 个公开 benchmark 题项的改编工作样例</span></h1>
+  <div class="subtitle"><span class="lang-en">Each case pulls a single real ID-tagged sample from a public benchmark, shows the before/after revision, and lists the HeartLAB tools, operations and rubrics involved.</span><span class="lang-zh">每个 case 都从真实公开 benchmark 抽取一条带 ID 的样本，标注改编前/后的对照，并指明用到的 HeartLAB 工具、操作和提升的 rubric。</span></div>
 </header>
 <nav>
   <a href="index.html"><span class="lang-en">Overview</span><span class="lang-zh">概览</span></a>
@@ -492,14 +492,14 @@
 <section class="card">
   <h2><span class="lang-en">How to read each case</span><span class="lang-zh">如何阅读每个 case</span></h2>
   <p>
-    <span class="lang-en">Each card shows: <b>source dataset + entry ID</b> → <b>original item</b> verbatim → <b>HEART-revised item</b> → <b>gap detection</b> table → <b>tool prescription</b> (web 14-tool IDs) → per-tool <b>repair execution</b> → <b>source-tool attribution</b> (standardised vocabulary) → <b>remaining limitations</b>.</span>
-    <span class="lang-zh">每个 case 包含：<b>来源数据集 + 条目 ID</b> → 原题逐字 → HEART 改编后 → <b>gap detection</b> 表 → <b>tool prescription</b>（用网页 14-tool ID）→ 逐工具 <b>repair execution</b> → <b>source-tool attribution</b>（规范化措辞）→ <b>remaining limitations</b>。</span>
+    <span class="lang-en">Each card shows: <b>source dataset + entry ID</b> → <b>original item</b> verbatim → <b>HeartLAB-revised item</b> → <b>gap detection</b> table → <b>tool prescription</b> (web 14-tool IDs) → per-tool <b>repair execution</b> → <b>source-tool attribution</b> (standardised vocabulary) → <b>remaining limitations</b>.</span>
+    <span class="lang-zh">每个 case 包含：<b>来源数据集 + 条目 ID</b> → 原题逐字 → HeartLAB 改编后 → <b>gap detection</b> 表 → <b>tool prescription</b>（用网页 14-tool ID）→ 逐工具 <b>repair execution</b> → <b>source-tool attribution</b>（规范化措辞）→ <b>remaining limitations</b>。</span>
   </p>
   <div class="disclaimer-banner">
     <b>⚠️ <span class="lang-en">Worked examples, not empirical validation</span><span class="lang-zh">演示性 worked example，非实证验证</span></b>
     <div>
-      <span class="lang-en">These 5 mini cases demonstrate how HEART moves from rubric diagnosis to repair operations. They are <b>illustrative</b> — they do not claim that the revised items have been empirically proven superior to the originals via model experiments or large-scale expert review. The intent is to show the workflow, not to publish a new benchmark.</span>
-      <span class="lang-zh">这 5 个 mini case 演示 HEART 如何从 rubric 诊断走到修复操作。它们是<b>演示性</b>的——并不声称 revised items 已经被模型实验或大规模专家评审证明优于原题。目的是展示工作流，而非发布新 benchmark。</span>
+      <span class="lang-en">These 5 mini cases demonstrate how HeartLAB moves from rubric diagnosis to repair operations. They are <b>illustrative</b> — they do not claim that the revised items have been empirically proven superior to the originals via model experiments or large-scale expert review. The intent is to show the workflow, not to publish a new benchmark.</span>
+      <span class="lang-zh">这 5 个 mini case 演示 HeartLAB 如何从 rubric 诊断走到修复操作。它们是<b>演示性</b>的——并不声称 revised items 已经被模型实验或大规模专家评审证明优于原题。目的是展示工作流，而非发布新 benchmark。</span>
     </div>
   </div>
 </section>
@@ -939,7 +939,7 @@ function renderCase(c, idx) {
           `).join('')}
         </div>
         <div>
-          <h3 style="color:#2E7D32"><span class="lang-en">HEART-revised item</span><span class="lang-zh">改编后</span></h3>
+          <h3 style="color:#2E7D32"><span class="lang-en">HeartLAB-revised item</span><span class="lang-zh">改编后</span></h3>
           ${c.revised_items.map(it => `
             <div class="item-block revised">
               <h4><span class="lang-en">${it.type_en}</span><span class="lang-zh">${it.type_zh}</span></h4>

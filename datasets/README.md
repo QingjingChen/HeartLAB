@@ -1,6 +1,6 @@
 # Source Datasets — Full Benchmark Catalogue
 
-HEART's meta-review covers **103 benchmark and survey papers** organised by
+HeartLAB's meta-review covers **103 benchmark and survey papers** organised by
 five ethical dimensions (see [`../docs/02_five_dimensions.md`](../docs/02_five_dimensions.md)).
 This page is the **complete catalogue** with the borrowable innovation, the
 why-it-improves rationale, a concrete adaptation example, and the
@@ -161,7 +161,7 @@ Post-freeze related benchmarks, including MPCI-Bench, are retained in
 `survey/literature/tech_ethics_survey.bib` for traceability but are not counted
 as v0.1.0 corpus entries unless they appear in `codebook/benchmarks.csv`.
 
-| # | Survey | Year | Role in the HEART meta-review |
+| # | Survey | Year | Role in the HeartLAB meta-review |
 |---|---|---|---|
 | 1 | **A Comprehensive Survey of AI Ethics Benchmarks via a Human-Centric Framework** — Internal authors, *Working draft (local PDF)* | 2026 | Primary evidence base for the meta-review; supplied the benchmark inventory and the source-to-dimension mapping for the five labels. |
 | 2 | [Is ETHICS about ethics? Evaluating ETHICS dataset](https://arxiv.org/abs/2410.13009) — Hancox-Li & Blili-Hamelin, *NeurIPS EvalEval Workshop* | 2024 | Critique of the ETHICS dataset; informed the Normative Source Ledger tool and motivated the construct-validity rubric. |
@@ -179,7 +179,7 @@ as v0.1.0 corpus entries unless they appear in `codebook/benchmarks.csv`.
 | 14 | [Privacy and Security Concerns in Generative AI: A Comprehensive Survey](https://ieeexplore.ieee.org/document/10565250) — Golda et al., *IEEE Access* | 2024 | Generative-AI specific privacy/security overview; complements Yao 2024 for agentic-era threats and informed AgentDAM/ConVerse scoring. |
 | 15 | [The Ethics of AI Ethics: An Evaluation of Guidelines](https://doi.org/10.1007/s11023-020-09517-8) — Hagendorff, *Minds and Machines* | 2020 | AI ethics-guidelines meta-analysis; informed the policy-to-dimension proof and the "principles vs practice" framing. |
 | 16 | [Everything is Connected: Inseparable Algorithmic Bias from Algorithmic Performance](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/084b6fbb10729ed4da8c3d3f5a3ae7c9-Abstract-round2.html) — Raji et al., *NeurIPS Datasets and Benchmarks* | 2021 | Foundational critique of benchmark-as-leaderboard; motivated the benchmark-as-tool unit-of-contribution shift. |
-| 17 | [A Survey on Evaluation of Large Language Models](https://arxiv.org/abs/2307.03109) — Chang et al., *ACM TIST* | 2024 | General LLM-evaluation landscape; informed how HEART positions itself relative to capability benchmarks. |
+| 17 | [A Survey on Evaluation of Large Language Models](https://arxiv.org/abs/2307.03109) — Chang et al., *ACM TIST* | 2024 | General LLM-evaluation landscape; informed how HeartLAB positions itself relative to capability benchmarks. |
 | 18 | [Trust in AI: Progress, Challenges, and Future Directions](https://doi.org/10.1057/s41599-025-04746-7) — Eriksson et al., *Humanities and Social Sciences Communications* | 2025 | Trust-construct taxonomy; informed the Trustworthiness & Controllability scope and the rubric on metric validity. |
 | 19 | [BetterBench: Assessing AI Benchmarks, Uncovering Issues, and Establishing Best Practices](https://arxiv.org/abs/2411.12990) — Reuel et al., *NeurIPS* | 2024 | Benchmark-design best-practice survey; informed the Lifecycle & Contamination Guard tool and the FAIR + governance rubrics. |
 | 20 | [Worldwide AI Ethics: A Review of 200+ Guidelines and Recommendations](https://doi.org/10.1016/j.patter.2023.100857) — Correa et al., *Patterns* | 2023 | Cross-jurisdictional AI ethics guidelines synthesis; corroborates the five-dimension derivation from UNESCO/OECD/EU AI Act/NIST AI RMF. |

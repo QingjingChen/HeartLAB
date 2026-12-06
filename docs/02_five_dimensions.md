@@ -1,6 +1,6 @@
 # 02 — Five Policy-Grounded Dimensions
 
-HEART derives its **five benchmarkable ethical dimensions** from a fixed set
+HeartLAB derives its **five benchmarkable ethical dimensions** from a fixed set
 of public policy and governance documents, plus internal technology-ethics
 files. The dimensions are *not* invented by us, and they are *not* taken from
 benchmark names. They are the dimensions that recur across the policy

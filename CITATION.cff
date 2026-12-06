@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-title: "HEART: Human-centric Ethical Audit & Revision Toolkit for Benchmarks"
-message: "If you use HEART, please cite the archived resource DOI and the living GitHub repository."
+title: "HeartLAB: Human-centric Ethical Audit & Revision Toolkit for Language Benchmarks"
+message: "If you use HeartLAB, please cite the archived resource DOI and the living GitHub repository."
 type: dataset
 doi: "10.5281/zenodo.20578201"
 authors:
@@ -44,10 +44,10 @@ authors:
     family-names: "Liu"
     email: "liuyun89@tsinghua.edu.cn"
     affiliation: "School of Law, Institute for AI and Law, Tsinghua University"
-repository-code: "https://github.com/QingjingChen/Heart"
-url: "https://github.com/QingjingChen/Heart"
+repository-code: "https://github.com/QingjingChen/HeartLAB"
+url: "https://github.com/QingjingChen/HeartLAB"
 abstract: >
-  HEART is an interactive audit-and-repair toolkit for existing AI-ethics
+  HeartLAB is an interactive audit-and-repair toolkit for existing AI-ethics
   benchmarks. It treats each benchmark as a bundle of reusable tools
   (dataset patterns, task formats, metrics, evaluator protocols, governance
   practices). The resource bundles together: (a) a meta-review of 103

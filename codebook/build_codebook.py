@@ -1,4 +1,4 @@
-"""Rebuild the HEART codebook artifacts (CSVs + xlsx) from the website's
+"""Rebuild the HeartLAB codebook artifacts (CSVs + xlsx) from the website's
 canonical JSON data in docs/interactive/data/.
 
 Outputs (all written into codebook/):

@@ -14,7 +14,7 @@ This script checks:
   4. R2 ZH name is `规范基础`; R4 ZH name is `语境与利益相关方覆盖`
      (the two we standardised). No leftover variants.
   5. Internal links (`href="<page>.html"` or `#<anchor>`) all resolve.
-  6. No "HEART" full-form contains "Assessment" — only "Audit".
+  6. No "HeartLAB" full-form contains "Assessment" — only "Audit".
   7. No `class="active"` lives on the wrong nav target (each page should
      mark its own slot, or its C-stage sibling).
 
@@ -195,13 +195,13 @@ for html_path in SITE.glob('*.html'):
             err(f"{html_path.name}: broken internal link to {ref}")
 
 # ----------------------------------------------------------------------
-# 6. HEART acronym must use "Audit"
+# 6. HeartLAB acronym must use "Audit"
 # ----------------------------------------------------------------------
 for html_path in SITE.glob('*.html'):
     text = html_path.read_text(encoding='utf-8')
     # Catch acronym definitions: <b>H</b>uman-centric <b>E</b>thical <b>A</b>ssessment
     if re.search(r'<b>H</b>uman-centric\s*<b>E</b>thical\s*<b>A</b>ssessment', text):
-        err(f"{html_path.name}: HEART acronym defines 'A' as Assessment, must be Audit")
+        err(f"{html_path.name}: HeartLAB acronym defines 'A' as Assessment, must be Audit")
 
 # ----------------------------------------------------------------------
 # 7. Nav active highlighting
@@ -231,7 +231,7 @@ for html_path in SITE.glob('*.html'):
 # ----------------------------------------------------------------------
 # Report
 # ----------------------------------------------------------------------
-print("HEART site consistency check")
+print("HeartLAB site consistency check")
 print("=" * 50)
 print(f"benchmarks:   {actual['benchmarks']:>3}  (expect 103)")
 print(f"tools:        {actual['tools']:>3}  (expect 14)")

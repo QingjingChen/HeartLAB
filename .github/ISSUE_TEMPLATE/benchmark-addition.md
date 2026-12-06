@@ -1,6 +1,6 @@
 ---
 name: Add a benchmark to the meta-review
-about: Propose a new benchmark for inclusion in the HEART codebook
+about: Propose a new benchmark for inclusion in the HeartLAB codebook
 title: "[ADD] <benchmark name>"
 labels: benchmark-addition
 assignees: ''

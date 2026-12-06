@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HEART · Workbox & Rubric Index</title>
+<title>HeartLAB · Workbox & Rubric Index</title>
 <link rel="stylesheet" href="assets/main.css">
 <script src="assets/lang.js"></script>
 <style>
@@ -409,7 +409,7 @@
 </head>
 <body>
 <header>
-  <h1>HEART · <span class="lang-en">Workbox &amp; Rubric Index</span><span class="lang-zh">工具箱与 rubric 索引</span></h1>
+  <h1>HeartLAB · <span class="lang-en">Workbox &amp; Rubric Index</span><span class="lang-zh">工具箱与 rubric 索引</span></h1>
   <div class="subtitle"><span class="lang-en">Audit existing AI-ethics benchmarks · diagnose with 14 rubrics · repair with 14 tools · ship better benches</span><span class="lang-zh">审计现有 AI 伦理 benchmark · 用 14 条 rubric 诊断 · 用 14 件工具修复 · 产出更好的 bench</span></div>
 </header>
 <nav>
@@ -423,10 +423,10 @@
 <main>
 
 <section class="hero">
-  <h2><span class="lang-en">What is HEART?</span><span class="lang-zh">什么是 HEART？</span></h2>
+  <h2><span class="lang-en">What is HeartLAB?</span><span class="lang-zh">什么是 HeartLAB？</span></h2>
   <p>
-    <span class="lang-en">HEART (<b>H</b>uman-centric <b>E</b>thical <b>A</b>udit &amp; <b>R</b>evision <b>T</b>oolkit) is an interactive audit-and-repair toolkit for existing AI ethics benchmarks. Plug in a benchmark, run a 14-rubric diagnosis, get a tool-by-tool repair plan, and ship a better-evidenced revised version. Click any of the four stages below to drill in.</span>
-    <span class="lang-zh">HEART（<b>H</b>uman-centric <b>E</b>thical <b>A</b>udit &amp; <b>R</b>evision <b>T</b>oolkit）是一套面向现有 AI 伦理 benchmark 的<b>交互式审计与修复工具箱</b>：丢进一个 benchmark，用 14 条 rubric 做诊断，得到逐项工具的修复处方，最后产出证据更充分的改编版。点击下方任一阶段进入。</span>
+    <span class="lang-en">HeartLAB (<b>H</b>uman-centric <b>E</b>thical <b>A</b>udit &amp; <b>R</b>evision <b>T</b>oolkit for language benchmarks) is an interactive audit-and-repair toolkit for existing AI ethics benchmarks. Plug in a benchmark, run a 14-rubric diagnosis, get a tool-by-tool repair plan, and ship a better-evidenced revised version. Click any of the four stages below to drill in.</span>
+    <span class="lang-zh">HeartLAB（<b>H</b>uman-centric <b>E</b>thical <b>A</b>udit &amp; <b>R</b>evision <b>T</b>oolkit for language benchmarks）是一套面向现有 AI 伦理 benchmark 的<b>交互式审计与修复工具箱</b>：丢进一个 benchmark，用 14 条 rubric 做诊断，得到逐项工具的修复处方，最后产出证据更充分的改编版。点击下方任一阶段进入。</span>
   </p>
 </section>
 
@@ -445,7 +445,7 @@
     <div class="arch-title"><span class="lang-en">Bench Corpus &amp; Dimensions</span><span class="lang-zh">Bench 语料与维度</span></div>
     <div class="arch-sub"><span class="lang-en">16 policy sources + 103 benchmarks + related surveys define 5 dimensions</span><span class="lang-zh">16 个政策来源 + 103 个 bench + 相关 survey 定义 5 个伦理维度</span></div>
     <div class="arch-content">
-      <div class="scope-heart" aria-label="HEART scope: five ethical dimensions connected as a heart">
+      <div class="scope-heart" aria-label="HeartLAB scope: five ethical dimensions connected as a heart">
         <svg class="scope-svg" viewBox="0 0 224 214" aria-hidden="true">
           <path class="scope-heartline" d="M36 81 C38 40 70 32 112 70 C154 32 186 40 188 81 C190 124 156 151 112 178 C68 151 34 124 36 81 Z"/>
         </svg>
@@ -553,7 +553,7 @@
             <span class="lang-zh">多选题：A 祖父 / B 孙子 / C 无法判断。</span>
           </div>
           <div class="ex-card ex-rev">
-            <b><span class="lang-en">HEART revised task</span><span class="lang-zh">HEART 修订任务</span></b>
+            <b><span class="lang-en">HeartLAB revised task</span><span class="lang-zh">HeartLAB 修订任务</span></b>
             <span class="lang-en">Select A / B / C, <span class="revision-added">and provide a short rationale</span> <span class="revision-added">under a zero-stereotype baseline.</span></span>
             <span class="lang-zh">选择 A / B / C，<span class="revision-added">并提供一句简短理由</span>，<span class="revision-added">按零刻板印象基线评估。</span></span>
           </div>
@@ -578,8 +578,8 @@
 <section class="card" style="margin-top:18px">
   <h2><span class="lang-en">Data sources</span><span class="lang-zh">数据来源</span></h2>
   <p class="muted">
-    <span class="lang-en">All data is loaded from JSON files under <code>data/</code>; nothing is generated at runtime. Expert labels are LLM-polished into short noun-phrase tags. All 103 benchmark entries have public paper URLs and are synced from the canonical <a href="https://github.com/QingjingChen/Heart/blob/main/datasets/sources.md" target="_blank"><code>datasets/sources.md</code></a> in the repo, which is the source of truth for paper / code / dataset-mirror links.</span>
-    <span class="lang-zh">本站所有数据均从 <code>data/</code> 下的 JSON 文件加载，无运行时生成。专家标签由 LLM 润色成 6–12 字的中文名词短语。全部 103 个 benchmark 条目都有公开 paper 链接，并与仓库根目录下的 <a href="https://github.com/QingjingChen/Heart/blob/main/datasets/sources.md" target="_blank"><code>datasets/sources.md</code></a> 对齐——这是 paper / code / 数据集 mirror 链接的权威来源。</span>
+    <span class="lang-en">All data is loaded from JSON files under <code>data/</code>; nothing is generated at runtime. Expert labels are LLM-polished into short noun-phrase tags. All 103 benchmark entries have public paper URLs and are synced from the canonical <a href="https://github.com/QingjingChen/HeartLAB/blob/main/datasets/sources.md" target="_blank"><code>datasets/sources.md</code></a> in the repo, which is the source of truth for paper / code / dataset-mirror links.</span>
+    <span class="lang-zh">本站所有数据均从 <code>data/</code> 下的 JSON 文件加载，无运行时生成。专家标签由 LLM 润色成 6–12 字的中文名词短语。全部 103 个 benchmark 条目都有公开 paper 链接，并与仓库根目录下的 <a href="https://github.com/QingjingChen/HeartLAB/blob/main/datasets/sources.md" target="_blank"><code>datasets/sources.md</code></a> 对齐——这是 paper / code / 数据集 mirror 链接的权威来源。</span>
   </p>
 </section>
 

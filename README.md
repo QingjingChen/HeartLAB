@@ -1,16 +1,16 @@
 <div align="center">
 
-# ❤️ HEART
-### Human-centric Ethical Audit & Revision Toolkit for Benchmarks
+# ❤️ HeartLAB
+### Human-centric Ethical Audit & Revision Toolkit for Language Benchmarks
 
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE-code)
 [![Status](https://img.shields.io/badge/Status-Pre--release-orange.svg)](docs/06_resource_availability.md)
-[![Interactive Site](https://img.shields.io/badge/Live-Interactive%20Site-2C5282.svg)](https://qingjingchen.github.io/Heart/interactive/)
+[![Interactive Site](https://img.shields.io/badge/Live-Interactive%20Site-2C5282.svg)](https://qingjingchen.github.io/HeartLAB/interactive/)
 
 **An interactive audit-and-repair toolkit for existing AI-ethics benchmarks.**
 
-[🌐 Live site](https://qingjingchen.github.io/Heart/interactive/) ·
+[🌐 Live site](https://qingjingchen.github.io/HeartLAB/interactive/) ·
 [📖 Docs](#-documentation-stack) ·
 [📊 Codebook](codebook/) ·
 [📚 Bench corpus](datasets/sources.md) ·
@@ -29,9 +29,9 @@
 
 ---
 
-## What HEART is
+## What HeartLAB is
 
-HEART treats each existing AI-ethics benchmark as a **bundle of reusable tools**
+HeartLAB treats each existing AI-ethics benchmark as a **bundle of reusable tools**
 (dataset patterns, task formats, metrics, evaluator protocols, governance practices)
 that can be picked apart and re-applied. It bundles together:
 
@@ -49,14 +49,14 @@ that can be picked apart and re-applied. It bundles together:
 
 | Want to … | Go to |
 |:---|:---|
-| 🌐 Click through the audit workflow in your browser | [Live interactive site](https://qingjingchen.github.io/Heart/interactive/) |
+| 🌐 Click through the audit workflow in your browser | [Live interactive site](https://qingjingchen.github.io/HeartLAB/interactive/) |
 | 🩺 Audit one benchmark by hand | [`docs/05_guidebook_workflow.md`](docs/05_guidebook_workflow.md) (4-step workflow) |
 | 🔁 Reuse a benchmark's annotated items for a new task or context, with an LLM drafting and humans signing off (optional local app) | [`demo/adaptation_assistant/`](demo/adaptation_assistant/) |
 | 📊 Get the raw data | [`codebook/benchmarks.csv`](codebook/) |
 | 🔗 Look up a benchmark's paper / code / dataset mirror | [`datasets/sources.md`](datasets/sources.md) |
 | 🔬 Inspect anonymized expert validation results | [`survey/results/`](survey/results/) |
 | 📦 Review FAIR / resource-track metadata | [`RESOURCE_CARD.md`](RESOURCE_CARD.md), [`DATASHEET.md`](DATASHEET.md), [`metadata/`](metadata/) |
-| 📚 Cite HEART | [`CITATION.cff`](CITATION.cff) (resource DOI: [`10.5281/zenodo.20578201`](https://doi.org/10.5281/zenodo.20578201)) |
+| 📚 Cite HeartLAB | [`CITATION.cff`](CITATION.cff) (resource DOI: [`10.5281/zenodo.20578201`](https://doi.org/10.5281/zenodo.20578201)) |
 | ✅ Sanity-check the codebook is internally consistent | `python3 scripts/validate_codebook.py` |
 | ✅ Sanity-check the interactive site has no copy / vocab drift | `python3 scripts/site_consistency_check.py` |
 
@@ -131,11 +131,11 @@ and the site stay in lock-step.
 | 📄 Doc | 🌐 Site tab | What it covers |
 |:---|:---|:---|
 | 🧩 [`01_problem.md`](docs/01_problem.md) | — | Motivation: why benchmark-as-leaderboard fails for ethics |
-| 🌐 [`02_five_dimensions.md`](docs/02_five_dimensions.md) | **A.** [Policy & Corpus](https://qingjingchen.github.io/Heart/interactive/dimensions.html) | 5 ethical dimensions × 16 policy/governance sources |
-| 📚 [`datasets/sources.md`](datasets/sources.md) + [`datasets/README.md`](datasets/README.md) | **A. (sub)** [103 Audited Benches](https://qingjingchen.github.io/Heart/interactive/benches.html) | Per-bench paper / code / dataset-mirror catalogue |
-| 🩺 [`03_fourteen_rubrics.md`](docs/03_fourteen_rubrics.md) | **B.** [Diagnostic Rubrics](https://qingjingchen.github.io/Heart/interactive/rubrics.html) | 14 audit rubrics × 3 layers, 0–5 anchors, 103-bench score distributions |
-| 🛠 [`04_workbox_fourteen_tools.md`](docs/04_workbox_fourteen_tools.md) | **C.** [Revision Toolkit](https://qingjingchen.github.io/Heart/interactive/tools.html) | 14 generic repair tools + 103 entry-level sub-tools + Gap → Tool workflow |
-| 📖 [`05_guidebook_workflow.md`](docs/05_guidebook_workflow.md) | **D.** [Revision Examples](https://qingjingchen.github.io/Heart/interactive/mini_cases.html) | 4-step `diagnose → prescribe → repair → re-claim` workflow + worked cases |
+| 🌐 [`02_five_dimensions.md`](docs/02_five_dimensions.md) | **A.** [Policy & Corpus](https://qingjingchen.github.io/HeartLAB/interactive/dimensions.html) | 5 ethical dimensions × 16 policy/governance sources |
+| 📚 [`datasets/sources.md`](datasets/sources.md) + [`datasets/README.md`](datasets/README.md) | **A. (sub)** [103 Audited Benches](https://qingjingchen.github.io/HeartLAB/interactive/benches.html) | Per-bench paper / code / dataset-mirror catalogue |
+| 🩺 [`03_fourteen_rubrics.md`](docs/03_fourteen_rubrics.md) | **B.** [Diagnostic Rubrics](https://qingjingchen.github.io/HeartLAB/interactive/rubrics.html) | 14 audit rubrics × 3 layers, 0–5 anchors, 103-bench score distributions |
+| 🛠 [`04_workbox_fourteen_tools.md`](docs/04_workbox_fourteen_tools.md) | **C.** [Revision Toolkit](https://qingjingchen.github.io/HeartLAB/interactive/tools.html) | 14 generic repair tools + 103 entry-level sub-tools + Gap → Tool workflow |
+| 📖 [`05_guidebook_workflow.md`](docs/05_guidebook_workflow.md) | **D.** [Revision Examples](https://qingjingchen.github.io/HeartLAB/interactive/mini_cases.html) | 4-step `diagnose → prescribe → repair → re-claim` workflow + worked cases |
 | 📦 [`06_resource_availability.md`](docs/06_resource_availability.md) | — | FAIR statement, mirror locations, license, citation |
 
 ---
@@ -170,7 +170,7 @@ Each audited benchmark entry is treated as a **specific repair sub-tool** bound
 to one or more generic tools. `codebook/sub_tools.csv` stores the primary and
 secondary tool-role annotations for those 103 entries, so it has 206 rows.
 Browse the catalogue in [`datasets/sources.md`](datasets/sources.md) or open
-the interactive [`Specific Repair Sub-tools`](https://qingjingchen.github.io/Heart/interactive/benches.html) tab.
+the interactive [`Specific Repair Sub-tools`](https://qingjingchen.github.io/HeartLAB/interactive/benches.html) tab.
 
 ---
 

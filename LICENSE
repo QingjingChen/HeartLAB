@@ -1,11 +1,11 @@
 Attribution 4.0 International (CC BY 4.0)
 =========================================
 
-Copyright (c) 2026 the HEART Authors (anonymous; canonical attribution to be
+Copyright (c) 2026 the HeartLAB Authors (anonymous; canonical attribution to be
 added at release time).
 
 This license applies to the following components of this repository:
-  - The HEART workbook (workbook/heart_toolkit.xlsx and all CSV exports)
+  - The HeartLAB workbook (workbook/heart_toolkit.xlsx and all CSV exports)
   - All documentation in docs/, datasets/, demo/, paper/, and README.md
   - The 14-rubric definitions and 0-5 anchors
   - The dataset index and policy-to-dimension mapping

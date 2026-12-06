@@ -1,7 +1,7 @@
 # 06 — Resource Availability & FAIR Statement
 
 This document records the **availability, licensing, and FAIR-principle
-status** of the HEART resource. It is the canonical reference for downstream
+status** of the HeartLAB resource. It is the canonical reference for downstream
 users.
 
 ---
@@ -21,7 +21,7 @@ users.
 | Resource card | [`RESOURCE_CARD.md`](../RESOURCE_CARD.md) | [Zenodo DOI: 10.5281/zenodo.20578201](https://doi.org/10.5281/zenodo.20578201) |
 | Datasheet | [`DATASHEET.md`](../DATASHEET.md) | [Zenodo DOI: 10.5281/zenodo.20578201](https://doi.org/10.5281/zenodo.20578201) |
 | Metadata / provenance schema | [`metadata/heart_metadata_schema.json`](../metadata/heart_metadata_schema.json) | [Zenodo DOI: 10.5281/zenodo.20578201](https://doi.org/10.5281/zenodo.20578201) |
-| Interactive site | [`docs/interactive/`](interactive/) (live at [qingjingchen.github.io/Heart/interactive/](https://qingjingchen.github.io/Heart/interactive/)) | GitHub Pages |
+| Interactive site | [`docs/interactive/`](interactive/) (live at [qingjingchen.github.io/HeartLAB/interactive/](https://qingjingchen.github.io/HeartLAB/interactive/)) | GitHub Pages |
 | Companion paper PDF | [`paper/README.md`](../paper/README.md) (added at release time) | — |
 
 The reviewed v0.1.0 artifact is archived at Zenodo:
@@ -33,7 +33,7 @@ The reviewed v0.1.0 artifact is archived at Zenodo:
 
 ### Findable
 
-- This repository is **public** at <https://github.com/QingjingChen/Heart>.
+- This repository is **public** at <https://github.com/QingjingChen/HeartLAB>.
 - The archival v0.1.0 release has a persistent **Zenodo DOI**:
   <https://doi.org/10.5281/zenodo.20578201>.
 - The repository has a `CITATION.cff` with bibliographic metadata (final
@@ -109,7 +109,7 @@ The reviewed v0.1.0 artifact is archived at Zenodo:
   [`.github/ISSUE_TEMPLATE/`](../.github/ISSUE_TEMPLATE/).
 - For **adding a new benchmark to the meta-review**, use the
   `benchmark-addition` template. Contributions are reviewed by at least one
-  HEART maintainer plus one external rubric-trained reviewer.
+  HeartLAB maintainer plus one external rubric-trained reviewer.
 
 ---
 

@@ -1,6 +1,6 @@
 """From triggered rubrics to concrete repairs.
 
-Two layers, matching the HEART workbox:
+Two layers, matching the HeartLAB workbox:
 
 1. **Tool selection** — which of the 14 workbox tools address the rubrics that
    the audit flagged.  The rubric -> tool mapping is not invented here; it is

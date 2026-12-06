@@ -1,12 +1,12 @@
 # Metadata and Provenance Schema
 
-This folder defines the machine-readable metadata expected for HEART resource
+This folder defines the machine-readable metadata expected for HeartLAB resource
 records.
 
 ## What "metadata schema" Means
 
 A metadata schema is a stable list of fields that each resource record should
-contain. For HEART, it tells users and scripts what fields to expect for:
+contain. For HeartLAB, it tells users and scripts what fields to expect for:
 
 - benchmark entries;
 - rubric records;
@@ -20,7 +20,7 @@ The JSON Schema is stored in:
 
 ## What "provenance" Means
 
-Provenance records where a claim or annotation came from. For HEART, provenance
+Provenance records where a claim or annotation came from. For HeartLAB, provenance
 fields include:
 
 - `source_bib_key`: the BibTeX key in `survey/literature/tech_ethics_survey.bib`;
@@ -32,7 +32,7 @@ fields include:
 - `review_status`: draft, expert-reviewed, adjudicated, or needs-update.
 
 These fields make the resource easier to audit, update, and reproduce. They
-also separate HEART from an automatic scoring benchmark: an LLM can parse the
+also separate HeartLAB from an automatic scoring benchmark: an LLM can parse the
 schema and draft evidence retrieval, but human experts remain responsible for
 final interpretation and calibration.
 

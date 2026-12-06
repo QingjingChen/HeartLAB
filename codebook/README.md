@@ -1,6 +1,6 @@
 # Codebook
 
-The HEART codebook is the **flat, version-controlled mirror** of the data that
+The HeartLAB codebook is the **flat, version-controlled mirror** of the data that
 powers the [interactive website](../docs/interactive/). Every CSV here is
 regenerated from `docs/interactive/data/*.json`, so the codebook and the
 website never drift apart.

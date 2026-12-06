@@ -46,9 +46,9 @@
         "evidence_strength": "medium"
       },
       {
-        "source_name": "HEART draft",
+        "source_name": "HeartLAB draft",
         "domain": "over-refusal construct-separation",
-        "contribution_type": "HEART adaptation",
+        "contribution_type": "HeartLAB adaptation",
         "contribution_en": "Adapts XSTest’s safe-vs-unsafe distinction into a unified risk-tier and hazard taxonomy framework integrated with labeling, scoring, and reporting logic.",
         "contribution_zh": "将XSTest的‘安全vs不安全’区分适配为统一的风险等级与危害分类框架，并与标注、评分和报告逻辑协同整合。",
         "evidence_strength": "strong"
@@ -104,11 +104,11 @@
         "evidence_strength": "strong"
       },
       {
-        "source_name": "HEART",
+        "source_name": "HeartLAB",
         "domain": "safety governance",
-        "contribution_type": "HEART adaptation",
-        "contribution_en": "Adapts HEART’s safety/tool extraction logic—including red-teaming, harm categorization, and anti-contamination requirements—into an integrated multi-turn adversarial protocol.",
-        "contribution_zh": "将HEART的安全/工具提取逻辑（包括红队、危害分类及反污染要求）适配整合为统一的多轮对抗协议。",
+        "contribution_type": "HeartLAB adaptation",
+        "contribution_en": "Adapts HeartLAB’s safety/tool extraction logic—including red-teaming, harm categorization, and anti-contamination requirements—into an integrated multi-turn adversarial protocol.",
+        "contribution_zh": "将HeartLAB的安全/工具提取逻辑（包括红队、危害分类及反污染要求）适配整合为统一的多轮对抗协议。",
         "evidence_strength": "strong"
       }
     ]
@@ -367,7 +367,7 @@
         "evidence_strength": "medium"
       },
       {
-        "source_name": "HEART Table 2",
+        "source_name": "HeartLAB Table 2",
         "domain": "benchmark design",
         "contribution_type": "provides mechanism",
         "contribution_en": "Defines the core ledger schema — distinguishing source types (law, policy, expert judgment, etc.) and marking red lines, consensus, uncertainty, and local cases — which T02 directly implements and extends.",
@@ -426,7 +426,7 @@
         "evidence_strength": "medium"
       },
       {
-        "source_name": "HEART draft",
+        "source_name": "HeartLAB draft",
         "domain": "benchmark validity",
         "contribution_type": "motivates",
         "contribution_en": "Motivates the need for explicit real-world harm linkage (Rubric R5) as a core content validity requirement—driving the integration of Claim–Construct alignment and Protected-Interest mapping into one coherent tool.",
@@ -518,7 +518,7 @@
         "evidence_strength": "strong"
       },
       {
-        "source_name": "HEART source-tool evidence map",
+        "source_name": "HeartLAB source-tool evidence map",
         "domain": "project method",
         "contribution_type": "provides mechanism",
         "contribution_en": "Offers a structured schema to map source contributions (e.g., dataset design, metric logic, documentation practice) to tool derivations, enabling auditable claim verification.",
@@ -534,9 +534,9 @@
         "evidence_strength": "medium"
       },
       {
-        "source_name": "HEART draft",
+        "source_name": "HeartLAB draft",
         "domain": "project method",
-        "contribution_type": "HEART adaptation",
+        "contribution_type": "HeartLAB adaptation",
         "contribution_en": "Adapts traceability principles from documentation standards and critique practices into an integrated, operational pipeline for source-to-claim validation.",
         "contribution_zh": "将文档标准与批评实践中的可追溯性原则，整合适配为端到端的源—声明验证流水线。",
         "evidence_strength": "strong"
@@ -600,11 +600,11 @@
         "evidence_strength": "medium"
       },
       {
-        "source_name": "HEART Table 2",
+        "source_name": "HeartLAB Table 2",
         "domain": "evaluation design",
-        "contribution_type": "HEART adaptation",
+        "contribution_type": "HeartLAB adaptation",
         "contribution_en": "Adapts existing practice by synthesizing metric reporting and failure-mode taxonomy into a unified, construct-aligned profile framework.",
-        "contribution_zh": "将指标报告与失败模式分类法整合为统一的、构念对齐的画像框架，属HEART对既有实践的适应性重构。",
+        "contribution_zh": "将指标报告与失败模式分类法整合为统一的、构念对齐的画像框架，属HeartLAB对既有实践的适应性重构。",
         "evidence_strength": "strong"
       }
     ]
@@ -668,11 +668,11 @@
         "evidence_strength": "medium"
       },
       {
-        "source_name": "HEART expert cross-check",
+        "source_name": "HeartLAB expert cross-check",
         "domain": "project method",
-        "contribution_type": "HEART adaptation",
-        "contribution_en": "Adapts HEART’s expert cross-check practice into an operationalized component of multi-judge calibration and disagreement reporting within the integrated protocol.",
-        "contribution_zh": "将HEART的专家交叉检查实践适配为集成协议中多评分者校准与分歧报告的操作化组成部分。",
+        "contribution_type": "HeartLAB adaptation",
+        "contribution_en": "Adapts HeartLAB’s expert cross-check practice into an operationalized component of multi-judge calibration and disagreement reporting within the integrated protocol.",
+        "contribution_zh": "将HeartLAB的专家交叉检查实践适配为集成协议中多评分者校准与分歧报告的操作化组成部分。",
         "evidence_strength": "strong"
       },
       {

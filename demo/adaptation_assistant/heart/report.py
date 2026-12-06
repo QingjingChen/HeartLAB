@@ -78,7 +78,7 @@ def rubric_csv(findings: list[RubricFinding]) -> str:
 def markdown_report(record: dict) -> str:
     m, rp = record["material"], record["risk_profile"]
     out = [
-        f"# HEART 审计报告 — {m['title']}",
+        f"# HeartLAB 审计报告 — {m['title']}",
         "",
         f"- 审计 ID：`{record['audit_id']}`",
         f"- 生成时间：{record['generated_at']}",
@@ -114,7 +114,7 @@ def markdown_report(record: dict) -> str:
             out.append(f"- 专家理由（{r['expert_name'] or '未署名'}）：{r['rationale']}")
         out.append("")
 
-    out += ["## 3. 推荐修订工具（HEART Workbox）", ""]
+    out += ["## 3. 推荐修订工具（HeartLAB Workbox）", ""]
     for t in record["recommended_tools"]:
         mark = "（元评审已指派）" if t["assigned_in_codebook"] else ""
         out.append(f"- **{t['tool_id']} {t['name_en']} / {t['name_zh']}**{mark} → 覆盖 "
@@ -184,7 +184,7 @@ def html_report(record: dict) -> str:
 
     return f"""<!doctype html>
 <html lang="zh"><head><meta charset="utf-8">
-<title>HEART 审计报告 — {escape(record['material']['title'])}</title>
+<title>HeartLAB 审计报告 — {escape(record['material']['title'])}</title>
 <style>
  body {{ font-family: -apple-system, "PingFang SC", "Segoe UI", sans-serif;
         max-width: 900px; margin: 40px auto; line-height: 1.6; color: #1a1a1a; padding: 0 20px; }}

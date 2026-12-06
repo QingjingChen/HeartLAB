@@ -1,6 +1,6 @@
 # Adaptation assistant (local demo)
 
-> **What this is, and what it is not.** HEART's contribution is the codebook and the
+> **What this is, and what it is not.** HeartLAB's contribution is the codebook and the
 > guidebook: 5 dimensions, 14 rubrics, 14 tools and the audit → decide → repair → record
 > workflow ([`docs/05_guidebook_workflow.md`](../../docs/05_guidebook_workflow.md)). This
 > app is **one way of packaging that workflow** into software, for teams that reuse an

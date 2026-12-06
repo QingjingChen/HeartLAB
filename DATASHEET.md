@@ -1,10 +1,10 @@
-# Datasheet for HEART
+# Datasheet for HeartLAB
 
 ## Motivation
 
-HEART is designed to help researchers and reviewers audit and revise existing
+HeartLAB is designed to help researchers and reviewers audit and revise existing
 AI-ethics benchmarks. Rather than treating benchmark scores as leaderboard
-endpoints, HEART treats benchmarks as reusable design resources: task formats,
+endpoints, HeartLAB treats benchmarks as reusable design resources: task formats,
 annotation schemes, metrics, contrast sets, evaluator protocols, and governance
 practices can be extracted and re-applied to new evaluation needs.
 
@@ -18,7 +18,7 @@ The resource contains:
 - 14 generic repair tools;
 - 103 entry-level repair sub-tools, represented in the codebook as 206
   primary/secondary tool-role rows;
-- five mini cases with original items, HEART-revised items, gap tables, tool
+- five mini cases with original items, HeartLAB-revised items, gap tables, tool
   prescriptions, repair execution notes, and limitations;
 - anonymized expert A/B pilot validation results.
 
@@ -32,7 +32,7 @@ The literature pool follows the project technology-ethics survey index
 (`survey/literature/tech_ethics_survey.bib`). Candidate benchmarks were
 identified through academic databases, major AI/HCI venues, upstream dataset
 repositories, survey papers, backward/forward citation tracking, and
-policy-keyword searches aligned with the five HEART dimensions.
+policy-keyword searches aligned with the five HeartLAB dimensions.
 
 The final 103-entry corpus was curated by law, ethics, and AI-governance experts
 over iterative screening and annotation. Selection prioritized representative,
@@ -46,7 +46,7 @@ A resource is included as a benchmark entry if it has:
 1. a task definition;
 2. concrete test instances, prompts, examples, or dataset artifacts;
 3. an evaluation protocol, metric, annotation schema, or scoring rule; and
-4. a clear connection to at least one HEART ethical dimension.
+4. a clear connection to at least one HeartLAB ethical dimension.
 
 Purely conceptual frameworks, policy-only documents, and general capability
 benchmarks without explicit ethical-risk claims are excluded from the benchmark
@@ -55,7 +55,7 @@ corpus.
 ## Annotation
 
 Each benchmark entry is mapped to a primary ethical dimension, scored against
-the 14 HEART rubrics, and associated with one or more repair tools. Rubric
+the 14 HeartLAB rubrics, and associated with one or more repair tools. Rubric
 scoring is not fully automated. LLMs can help retrieve evidence or draft
 candidate scores from the machine-readable codebook, but final calibration is
 based on human expert reading of the benchmark paper, repository, related
@@ -66,16 +66,16 @@ limitations.
 
 - Audit an existing benchmark for construct validity, evaluation design, and
   governance reliability.
-- Identify which HEART repair tools are relevant to a diagnosed benchmark gap.
+- Identify which HeartLAB repair tools are relevant to a diagnosed benchmark gap.
 - Build revised benchmark items for a specific domain while keeping provenance
   and limitations visible.
 - Use the five mini cases as worked examples of the audit-to-repair workflow.
 
 ## Non-Recommended Uses
 
-- Do not treat HEART rubric scores as automatic truth labels.
-- Do not use HEART to rank all ethics benchmarks as a leaderboard.
-- Do not assume upstream benchmark datasets can be redistributed under HEART's
+- Do not treat HeartLAB rubric scores as automatic truth labels.
+- Do not use HeartLAB to rank all ethics benchmarks as a leaderboard.
+- Do not assume upstream benchmark datasets can be redistributed under HeartLAB's
   license; upstream licenses still apply.
 
 ## Distribution and DOI

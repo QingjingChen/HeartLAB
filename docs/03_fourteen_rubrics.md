@@ -1,6 +1,6 @@
 # 03 — The 14 Audit Rubrics
 
-The HEART meta-review applies the same **14 rubrics** to every one of the
+The HeartLAB meta-review applies the same **14 rubrics** to every one of the
 103 benchmark entries folded into the rubric score-distribution analysis
 below. Each rubric has a 0–5 anchor scale; each anchor is
 described by **observable evidence in the benchmark paper or dataset
@@ -56,7 +56,7 @@ across the 103 originally-reviewed papers** — for example:
 
 > Construct clarity: 1 pt × 3 papers; 2 pt × 16; 3 pt × 39; 4 pt × 39; 5 pt × 6 (n = 103)
 
-This distribution is what lets HEART avoid certifying any individual
+This distribution is what lets HeartLAB avoid certifying any individual
 benchmark as "good enough." Even on the most generous rubric, only a single-digit
 number of the 103 reviewed papers reach a 5; that is the signal that the
 borrowing-and-repair stance — not the leaderboard stance — is the right one.
@@ -64,7 +64,7 @@ borrowing-and-repair stance — not the leaderboard stance — is the right one.
 ## How the rubrics interact with the workbox
 
 A **missing or weak** rubric is what triggers a specific repair tool in the
-[`HEART Workbox`](04_workbox_fourteen_tools.md):
+[`HeartLAB Workbox`](04_workbox_fourteen_tools.md):
 
 | If this rubric is weak | Use this tool |
 |---|---|

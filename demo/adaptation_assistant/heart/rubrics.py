@@ -1,6 +1,6 @@
 """Cue patterns that turn rubric anchors into searchable textual evidence.
 
-Each of the 14 HEART rubrics is scored 0-5 against *observable evidence in the
+Each of the 14 HeartLAB rubrics is scored 0-5 against *observable evidence in the
 benchmark paper or dataset documentation*.  The demo makes that operational:
 every anchor tier is backed by cue patterns, and every proposed score has to
 point at the character span that triggered it.

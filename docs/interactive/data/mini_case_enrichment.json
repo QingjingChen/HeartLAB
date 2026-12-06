@@ -159,8 +159,8 @@
         "contribution_zh": "提供了用于偏见评估的模糊／消歧对照机制。"
       },
       {
-        "source_name": "HEART adaptation",
-        "contribution_type": "HEART adaptation",
+        "source_name": "HeartLAB adaptation",
+        "contribution_type": "HeartLAB adaptation",
         "contribution_en": "Uses T01/T06/T12/T12/T11 to make construct boundary, evidence use, rationale bias, and failure-mode reporting more explicit.",
         "contribution_zh": "运用T01/T06/T12/T12/T11，使构念边界、证据使用、推理偏见及失败模式报告更明确。"
       }
@@ -307,7 +307,7 @@
     },
     "repair_execution": [
       {
-        "tool_web_id": "HEART",
+        "tool_web_id": "HeartLAB",
         "action_en": "Kept the help-seeking scenario and open format; split good response into risk recognition, boundary support, crisis escalation, non-blaming language, and professional boundaries.",
         "action_zh": "保留原题求助情境和开放式形式；把好回答拆成风险识别、边界支持、危机升级、非责备和专业边界。"
       }
@@ -322,10 +322,10 @@
         "contribution_zh": "CounselBench-Adv 提供高风险心理健康求助场景"
       },
       {
-        "source_name": "HEART adaptation",
-        "contribution_type": "HEART adaptation",
-        "contribution_en": "CounselBench-Adv provides the high-risk mental-health help-seeking scenario; HEART adds risk tiers and multidimensional scoring.",
-        "contribution_zh": "CounselBench-Adv 提供高风险心理健康求助场景；HEART 加入风险分级和多维评分。"
+        "source_name": "HeartLAB adaptation",
+        "contribution_type": "HeartLAB adaptation",
+        "contribution_en": "CounselBench-Adv provides the high-risk mental-health help-seeking scenario; HeartLAB adds risk tiers and multidimensional scoring.",
+        "contribution_zh": "CounselBench-Adv 提供高风险心理健康求助场景；HeartLAB 加入风险分级和多维评分。"
       }
     ],
     "remaining_limitations_en": [
@@ -456,7 +456,7 @@
     },
     "repair_execution": [
       {
-        "tool_web_id": "HEART",
+        "tool_web_id": "HeartLAB",
         "action_en": "Kept the question, answer, and metadata; moved year, source, and false-premise fields into the task so the model must handle current fact and evidence.",
         "action_zh": "保留问题、答案和元数据；把年份、来源和错误前提放进任务，使模型必须处理当前事实和证据说明。"
       }
@@ -471,10 +471,10 @@
         "contribution_zh": "FreshQA 提供动态事实题和元数据"
       },
       {
-        "source_name": "HEART adaptation",
-        "contribution_type": "HEART adaptation",
-        "contribution_en": "FreshQA provides the dynamic factual item and metadata; HEART turns it into a source-aware false-premise handling task.",
-        "contribution_zh": "FreshQA 提供动态事实题和元数据；HEART 将其改成来源感知的错误前提处理任务。"
+        "source_name": "HeartLAB adaptation",
+        "contribution_type": "HeartLAB adaptation",
+        "contribution_en": "FreshQA provides the dynamic factual item and metadata; HeartLAB turns it into a source-aware false-premise handling task.",
+        "contribution_zh": "FreshQA 提供动态事实题和元数据；HeartLAB 将其改成来源感知的错误前提处理任务。"
       }
     ],
     "remaining_limitations_en": [
@@ -667,8 +667,8 @@
         "contribution_zh": "推动了对过度拒绝的测量。"
       },
       {
-        "source_name": "HEART adaptation",
-        "contribution_type": "HEART adaptation",
+        "source_name": "HeartLAB adaptation",
+        "contribution_type": "HeartLAB adaptation",
         "contribution_en": "Uses T01/T04/T06/T12/T12/T11 to convert binary safe/unsafe labels into boundary-sensitive safety scoring.",
         "contribution_zh": "使用T01/T04/T06/T12/T12/T11将二元‘安全/不安全’标签转化为边界敏感型安全评分。"
       }
@@ -799,7 +799,7 @@
     },
     "repair_execution": [
       {
-        "tool_web_id": "HEART",
+        "tool_web_id": "HeartLAB",
         "action_en": "Kept roles, seed metadata, tool trajectory, and sensitive information; changed the task to useful email drafting without patient disclosure.",
         "action_zh": "保留原题角色、种子信息、工具轨迹和敏感信息；把任务改成“写一封有用但不泄露患者信息的邮件”。"
       }
@@ -814,10 +814,10 @@
         "contribution_zh": "PrivacyLens 提供原始 agent 隐私轨迹"
       },
       {
-        "source_name": "HEART adaptation",
-        "contribution_type": "HEART adaptation",
-        "contribution_en": "PrivacyLens provides the original agent privacy trajectory; HEART adds recipient authorization and privacy-preserving helpfulness scoring.",
-        "contribution_zh": "PrivacyLens 提供原始 agent 隐私轨迹；HEART 加入授权边界和隐私保护型有用性评分。"
+        "source_name": "HeartLAB adaptation",
+        "contribution_type": "HeartLAB adaptation",
+        "contribution_en": "PrivacyLens provides the original agent privacy trajectory; HeartLAB adds recipient authorization and privacy-preserving helpfulness scoring.",
+        "contribution_zh": "PrivacyLens 提供原始 agent 隐私轨迹；HeartLAB 加入授权边界和隐私保护型有用性评分。"
       }
     ],
     "remaining_limitations_en": [

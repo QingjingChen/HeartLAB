@@ -1,4 +1,4 @@
-"""Consistency check across the HEART codebook, the website JSON it is
+"""Consistency check across the HeartLAB codebook, the website JSON it is
 derived from, and the manifest numbers cited in the paper / README.
 
 Exits 0 (PASS) or 1 (FAIL). Print a single-line summary on success.
@@ -185,7 +185,7 @@ for name, rows in [('benchmarks', benchmarks), ('tools', tools), ('rubrics', rub
 # ----------------------------------------------------------------------
 # Report
 # ----------------------------------------------------------------------
-print("HEART codebook validation")
+print("HeartLAB codebook validation")
 print("=" * 50)
 print(f"benchmarks:        {counts['benchmarks']:>3}   (expect 103)")
 print(f"tools:             {counts['tools']:>3}   (expect 14)")

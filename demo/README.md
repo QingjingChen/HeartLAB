@@ -1,13 +1,13 @@
-# HEART Demo
+# HeartLAB Demo
 
-Two demos ship with HEART. The **interactive site** below walks through the codebook and the guidebook in the browser. The **adaptation assistant** ([`adaptation_assistant/`](adaptation_assistant/)) is a local app that packages the reuse workflow---audit, adapt an item, batch-reuse a dataset with human sign-off---for one kind of use. Neither is the toolkit itself: the codebook and the guidebook are, and an organisation can follow them with or without these demos.
+Two demos ship with HeartLAB. The **interactive site** below walks through the codebook and the guidebook in the browser. The **adaptation assistant** ([`adaptation_assistant/`](adaptation_assistant/)) is a local app that packages the reuse workflow---audit, adapt an item, batch-reuse a dataset with human sign-off---for one kind of use. Neither is the toolkit itself: the codebook and the guidebook are, and an organisation can follow them with or without these demos.
 
-The interactive HEART demo now lives **inside this repository** as a static
+The interactive HeartLAB demo now lives **inside this repository** as a static
 GitHub-Pages site — no separate backend or repo needed.
 
 ## 🌐 Try it
 
-**Live**: [https://qingjingchen.github.io/Heart/interactive/](https://qingjingchen.github.io/Heart/interactive/)
+**Live**: [https://qingjingchen.github.io/HeartLAB/interactive/](https://qingjingchen.github.io/HeartLAB/interactive/)
 
 **Source**: [`docs/interactive/`](../docs/interactive/) — vanilla HTML + JS + JSON,
 no build step. To run locally:
@@ -20,7 +20,7 @@ python3 -m http.server 8000
 
 ## 🗺 What you get
 
-The site walks you through HEART end to end:
+The site walks you through HeartLAB end to end:
 
 | Stage | Page | What it shows |
 |:---|:---|:---|
@@ -53,7 +53,7 @@ existing benchmark's annotated items for a new task or context. It drafts retarg
 items with any OpenAI-compatible model (including one you host or fine-tune), states
 for every original annotation whether it is kept, mapped, newly annotated or dropped,
 and accepts a revision only after a named reviewer has decided every human-only check.
-It is one packaging of the guidebook workflow, not a requirement for using HEART; see
+It is one packaging of the guidebook workflow, not a requirement for using HeartLAB; see
 its README for running it and for an example of how an annotation team can divide the
 steps.
 

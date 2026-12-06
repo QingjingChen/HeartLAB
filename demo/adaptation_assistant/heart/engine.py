@@ -183,7 +183,7 @@ class RiskProfile:
 
     @property
     def band(self) -> str:
-        """Descriptive band only. HEART does not certify benchmarks, so this is
+        """Descriptive band only. HeartLAB does not certify benchmarks, so this is
         deliberately phrased as a reading of the evidence, not a pass/fail."""
         if self.ers >= 70:
             return "证据缺口广泛 / wide evidence gap"

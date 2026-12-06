@@ -1,6 +1,6 @@
-"""Loading the HEART codebook snapshot and turning entries into audit material.
+"""Loading the HeartLAB codebook snapshot and turning entries into audit material.
 
-Everything here comes from the published HEART resource package
+Everything here comes from the published HeartLAB resource package
 (`codebook/rubrics.csv`, `codebook/benchmarks.csv`, `codebook/tools.csv`,
 snapshotted under `heart_demo/data/`), plus item samples pulled from the
 locally mirrored benchmark corpus by `build_data.py`.
@@ -57,7 +57,7 @@ class Material:
     items: list[dict] = field(default_factory=list)   # real dataset items
     item_source: str | None = None
     structural: list[dict] = field(default_factory=list)  # schema-derived evidence
-    # Sections that merely echo HEART's own rubric/tool vocabulary are excluded
+    # Sections that merely echo HeartLAB's own rubric/tool vocabulary are excluded
     # from cue scanning, so a benchmark never earns evidence from our metadata.
     no_scan: set[str] = field(default_factory=set)
 
@@ -140,7 +140,7 @@ def _add(parts: list[str], sections: list[Section], name: str, body: str) -> Non
 def build_material(record: dict, lang: str = "en") -> Material:
     """Assemble the benchmark card that the audit engine reads.
 
-    The card is built only from fields the HEART meta-review actually recorded
+    The card is built only from fields the HeartLAB meta-review actually recorded
     for this entry, plus items mirrored locally.  Nothing is invented: if a
     field is empty, the corresponding section is simply absent — and its
     absence is what the audit reports as an evidence gap.
@@ -154,7 +154,7 @@ def build_material(record: dict, lang: str = "en") -> Material:
     head = f"# {name}\n"
     parts.append(head)
 
-    _add(parts, sections, "Ethical dimension (HEART)",
+    _add(parts, sections, "Ethical dimension (HeartLAB)",
          f"{dimension} / {record.get('dimension_zh', '')}")
     _add(parts, sections, "What the benchmark does (expert tag)",
          record.get(f"expert_tag{suffix}") or record.get("expert_tag_en", ""))
@@ -179,7 +179,7 @@ def build_material(record: dict, lang: str = "en") -> Material:
             f"{record.get('secondary_tool' + suffix) or record.get('secondary_tool_en','')}: "
             f"{record.get('secondary_subtool' + suffix) or record.get('secondary_subtool_en','')}"
         )
-    _add(parts, sections, "HEART workbox assignment", "\n".join(tool_lines))
+    _add(parts, sections, "HeartLAB workbox assignment", "\n".join(tool_lines))
     _add(parts, sections, "Adaptation prompt",
          record.get(f"adaptation_prompt{suffix}") or record.get("adaptation_prompt_en", ""))
     _add(parts, sections, "Adaptation example",
@@ -210,7 +210,7 @@ def build_material(record: dict, lang: str = "en") -> Material:
         item_source=item_source,
         structural=structural,
         no_scan={"Rubrics this benchmark is known to strengthen",
-                 "HEART workbox assignment"},
+                 "HeartLAB workbox assignment"},
     )
 
 

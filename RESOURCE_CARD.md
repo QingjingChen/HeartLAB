@@ -1,11 +1,11 @@
-# HEART Resource Card
+# HeartLAB Resource Card
 
 ## Resource Identity
 
-- **Name:** HEART: Human-centric Ethical Audit and Revision Toolkit for Benchmarks
+- **Name:** HeartLAB: Human-centric Ethical Audit and Revision Toolkit for Language Benchmarks
 - **Version:** v0.1.0
-- **Repository:** <https://github.com/QingjingChen/Heart>
-- **Interactive site:** <https://qingjingchen.github.io/Heart/interactive/>
+- **Repository:** <https://github.com/QingjingChen/HeartLAB>
+- **Interactive site:** <https://qingjingchen.github.io/HeartLAB/interactive/>
 - **DOI:** <https://doi.org/10.5281/zenodo.20578201>
 - **License:** CC-BY-4.0 for data, documentation, codebook, rubric anchors, and resource metadata; MIT for scripts and site code.
 
@@ -29,7 +29,7 @@ Here, "machine-readable" means that the resource is exposed as structured files
 that scripts or LLM-assisted workflows can parse without manually reading the
 website: CSV, JSON, BibTeX, and XLSX tables with stable column names. The 14
 rubrics can therefore be used by an LLM or a script to draft a score, retrieve
-anchors, or recommend repair tools. However, HEART does **not** treat these
+anchors, or recommend repair tools. However, HeartLAB does **not** treat these
 scores as a benchmark-of-benchmarks. Rubric scoring is calibrated by human
 experts through close reading of the benchmark paper, repository, related
 surveys, later related-work discussions, and author-stated limitations.
@@ -49,7 +49,7 @@ source list.
 
 ## Expert Validation Package
 
-The mini cases contain original items and HEART-revised items in
+The mini cases contain original items and HeartLAB-revised items in
 `docs/interactive/data/mini_cases.json`. The blind A/B key is stored in
 `survey/results/blind_key.csv` and `survey/results/blind_key.json`. Expert votes
 are stored in anonymized form in `survey/results/expert_votes_anonymized_long.csv`.
@@ -85,6 +85,6 @@ in `survey/results/`. The committed figures were generated from
   ethics literature.
 - Expert rubric scores are evidence-guided human judgments; they should not be
   interpreted as automatic ground truth.
-- Upstream benchmark licenses remain controlled by the original authors. HEART
+- Upstream benchmark licenses remain controlled by the original authors. HeartLAB
   publishes an index, annotations, and repair guidance, not redistributed copies
   of all upstream datasets.

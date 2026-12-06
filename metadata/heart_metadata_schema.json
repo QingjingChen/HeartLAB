@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/QingjingChen/Heart/metadata/heart_metadata_schema.json",
-  "title": "HEART resource metadata schema",
-  "description": "Schema for machine-readable HEART benchmark, rubric, tool, mini-case, and expert-validation records.",
+  "$id": "https://github.com/QingjingChen/HeartLAB/metadata/heart_metadata_schema.json",
+  "title": "HeartLAB resource metadata schema",
+  "description": "Schema for machine-readable HeartLAB benchmark, rubric, tool, mini-case, and expert-validation records.",
   "type": "object",
   "properties": {
     "benchmark_entry": {

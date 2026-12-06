@@ -1,6 +1,6 @@
-# HEART · Interactive Workbox & Rubric Index
+# HeartLAB · Interactive Workbox & Rubric Index
 
-Static HTML/JS companion to the HEART resource paper. 7 pages, no build
+Static HTML/JS companion to the HeartLAB resource paper. 7 pages, no build
 step. GitHub Pages serves it as-is.
 
 ## Pages
@@ -13,7 +13,7 @@ step. GitHub Pages serves it as-is.
 | `rubric_matrix.html` | Plotly 14×14 heatmap. Click any cell to open explainable card with repair mechanism, strongest benchmark evidence (with deep paper link), and adaptation prompt. |
 | `tools.html` | 14 tools as a toolbox UI grouped by the **3 rubric layers** (Content Validity / Evaluation Design / Governance Reliability). Click any card to open a modal with collapsible accordion sections. |
 | `benches.html` | DataTables-searchable 103-entry lookup. Column 3 is **专家标签** (expert label — all 103 are filled; the 18 originally blank ones were extracted via Qwen Plus from each entry's tool explanation + adaptation example). Click `+` for the full primary/secondary mapping with sub-tool, prompt, example. |
-| `mini_cases.html` | **5 real-data adaptation examples** (BBQ Age / XSTest / FreshQA / PrivacyLens / CounselBench-Adv). Each shows the original item verbatim (with entry ID), the HEART-revised item, and which T-tools + operations were applied, the lifted rubrics, and a why-improved note. |
+| `mini_cases.html` | **5 real-data adaptation examples** (BBQ Age / XSTest / FreshQA / PrivacyLens / CounselBench-Adv). Each shows the original item verbatim (with entry ID), the HeartLAB-revised item, and which T-tools + operations were applied, the lifted rubrics, and a why-improved note. |
 
 ## Tool layering (rubric layer)
 
@@ -61,4 +61,4 @@ python3 -m http.server 8000
 ## GitHub Pages
 
 Served from `docs/interactive/` on the `main` branch.
-Live: `https://qingjingchen.github.io/Heart/interactive/`
+Live: `https://qingjingchen.github.io/HeartLAB/interactive/`
