@@ -36,7 +36,7 @@ HeartLAB treats each existing AI-ethics benchmark as a **bundle of reusable tool
 that can be picked apart and re-applied. It bundles together:
 
 - 📑 a meta-review of **103 benchmark entries + 16 policy/governance sources** along **5 ethical dimensions**
-- 🩺 a **14-rubric** diagnostic codebook with v2 calibrated anchors, expert-validated across all 103 entries
+- 🩺 a **14-rubric** diagnostic codebook with v2 calibrated anchors, applied to all 103 entries as provisional AI-assisted annotations with selective human verification
 - 🧰 a **two-layer workbox** of repair tools: 14 **generic** tools (the canonical workbox) + 103 **entry-level** sub-tools, with primary/secondary tool-role annotations
 - 📖 a 4-step **audit → diagnosis → tool prescription → revision** guidebook
 - 🌐 an **interactive site** that walks through the full workflow in the browser
@@ -54,7 +54,7 @@ that can be picked apart and re-applied. It bundles together:
 | 🔁 Reuse a benchmark's annotated items for a new task or context, with an LLM drafting and humans signing off (optional local app) | [`demo/adaptation_assistant/`](demo/adaptation_assistant/) |
 | 📊 Get the raw data | [`codebook/benchmarks.csv`](codebook/) |
 | 🔗 Look up a benchmark's paper / code / dataset mirror | [`datasets/sources.md`](datasets/sources.md) |
-| 🔬 Inspect anonymized expert validation results | [`survey/results/`](survey/results/) |
+| 🔬 Inspect anonymized formative expert assessment results | [`survey/results/`](survey/results/) |
 | 📦 Review FAIR / resource-track metadata | [`RESOURCE_CARD.md`](RESOURCE_CARD.md), [`DATASHEET.md`](DATASHEET.md), [`metadata/`](metadata/) |
 | 📚 Cite HeartLAB | [`CITATION.cff`](CITATION.cff) (resource DOI: [`10.5281/zenodo.20578201`](https://doi.org/10.5281/zenodo.20578201)) |
 | ✅ Sanity-check the codebook is internally consistent | `python3 scripts/validate_codebook.py` |
@@ -95,9 +95,14 @@ The 14-rubric codebook has a machine-readable version in
 `codebook/rubrics.csv` and `docs/interactive/data/rubrics_full.json`. Here,
 "machine-readable" means stable structured fields that a script or LLM-assisted
 workflow can parse (rubric IDs, layers, anchor text, score distributions,
-calibration notes). LLMs may assist evidence retrieval or draft scoring, but
-final rubric calibration is performed by human experts through paper,
-repository, related-work, survey, and limitation review.
+calibration notes).
+
+**Annotation status.** The 103-entry corpus contains provisional AI-assisted annotations with selective
+human verification. Ten researchers took part in screening and discussing
+candidate benchmarks; two researchers carried out the detailed coding of the
+revision tools, and a further researcher reviewed privacy-related materials.
+Exhaustive human verification and independent double coding have not yet been
+completed, so rubric scores should not be read as judgements of benchmark quality.
 
 ### Manifest numbers
 
@@ -202,7 +207,7 @@ the interactive [`Specific Repair Sub-tools`](https://qingjingchen.github.io/Hea
 │   ├── README.md                        ← catalogue of 103 benches by dimension
 │   └── sources.md                       ← per-bench paper / code / Drive URLs
 │
-├── survey/                              🔬 expert validation + literature index
+├── survey/                              🔬 formative expert assessment + literature index
 │   ├── literature/tech_ethics_survey.bib ← 982-entry retrieval/literature pool
 │   └── results/                         ← anonymized A/B expert votes + figures
 │

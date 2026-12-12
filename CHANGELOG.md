@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — 2026-12-12
+
+- Corrected the description of the annotation process in README, DATASHEET,
+  RESOURCE_CARD and docs/03. Earlier text stated that the rubric scores were
+  expert-validated across all 103 entries and cross-checked by at least four
+  experts. The scores are provisional AI-assisted annotations with selective
+  human verification; exhaustive human review and independent double coding
+  have not been completed. The archived v0.1.0 release is unchanged.
+- Renamed the expert A/B "validation" to a formative expert assessment.
+
 ## Unreleased — 2026-12-06
 
 - Renamed the resource from HEART to HeartLAB (Human-centric Ethical Audit &

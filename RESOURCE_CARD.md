@@ -20,7 +20,7 @@
 | 14 generic repair tools | CSV, XLSX, Markdown, JSON | `codebook/tools.csv`, `docs/04_workbox_fourteen_tools.md`, `docs/interactive/data/t_tools.json` | Yes |
 | 103 entry-level repair sub-tools; 206 primary/secondary role rows | CSV, XLSX | `codebook/sub_tools.csv`, `codebook/heart_codebook.xlsx` | Yes |
 | Five worked mini cases | CSV, JSON, website cards | `codebook/mini_cases.csv`, `docs/interactive/data/mini_cases.json`, `docs/interactive/mini_cases.html` | Yes |
-| Blind expert A/B validation | anonymized CSV, PNG/PDF figures | `survey/results/` | Yes |
+| Formative blind expert A/B assessment | anonymized CSV, PNG/PDF figures | `survey/results/` | Yes |
 | Metadata and provenance schema | JSON Schema, Markdown | `metadata/heart_metadata_schema.json`, `metadata/README.md` | Yes |
 
 ## Machine-readable Codebook
@@ -30,9 +30,12 @@ that scripts or LLM-assisted workflows can parse without manually reading the
 website: CSV, JSON, BibTeX, and XLSX tables with stable column names. The 14
 rubrics can therefore be used by an LLM or a script to draft a score, retrieve
 anchors, or recommend repair tools. However, HeartLAB does **not** treat these
-scores as a benchmark-of-benchmarks. Rubric scoring is calibrated by human
-experts through close reading of the benchmark paper, repository, related
-surveys, later related-work discussions, and author-stated limitations.
+scores as a benchmark-of-benchmarks. The 103-entry corpus contains provisional AI-assisted annotations with selective
+human verification. Ten researchers took part in screening and discussing
+candidate benchmarks; two researchers carried out the detailed coding of the
+revision tools, and a further researcher reviewed privacy-related materials.
+Exhaustive human verification and independent double coding have not yet been
+completed, so rubric scores should not be read as judgements of benchmark quality.
 
 ## Corpus Boundary
 
@@ -47,14 +50,15 @@ benchmarks without explicit ethical-risk claims are excluded from the 103-entry
 benchmark corpus, though they may appear in the literature index or normative
 source list.
 
-## Expert Validation Package
+## Formative Expert Assessment Package
 
 The mini cases contain original items and HeartLAB-revised items in
 `docs/interactive/data/mini_cases.json`. The blind A/B key is stored in
 `survey/results/blind_key.csv` and `survey/results/blind_key.json`. Expert votes
 are stored in anonymized form in `survey/results/expert_votes_anonymized_long.csv`.
 The raw Google Form export is not committed because it contains respondent
-initials. The pilot validation uses four experts and reports Expert Revision
+initials. The formative pilot assessment uses four additional evaluators, who did not
+take part in coding the collection or the tools, and reports Expert Revision
 Success (ERS), whole-case preference, acceptability, and observed agreement.
 
 ## Installation and Reproduction
@@ -83,7 +87,8 @@ in `survey/results/`. The committed figures were generated from
   <https://doi.org/10.5281/zenodo.20578201>.
 - The 103-entry corpus is curated, not an exhaustive systematic review of all AI
   ethics literature.
-- Expert rubric scores are evidence-guided human judgments; they should not be
+- Rubric scores are provisional AI-assisted annotations with selective human
+  verification; they should not be
   interpreted as automatic ground truth.
 - Upstream benchmark licenses remain controlled by the original authors. HeartLAB
   publishes an index, annotations, and repair guidance, not redistributed copies

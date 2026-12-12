@@ -20,7 +20,7 @@ The resource contains:
   primary/secondary tool-role rows;
 - five mini cases with original items, HeartLAB-revised items, gap tables, tool
   prescriptions, repair execution notes, and limitations;
-- anonymized expert A/B pilot validation results.
+- anonymized results of a formative expert A/B assessment (four evaluators, five cases).
 
 The benchmark corpus is available as CSV and XLSX tables in `codebook/`, as a
 human-readable catalogue in `datasets/`, and as JSON-backed interactive pages in
@@ -34,8 +34,8 @@ identified through academic databases, major AI/HCI venues, upstream dataset
 repositories, survey papers, backward/forward citation tracking, and
 policy-keyword searches aligned with the five HeartLAB dimensions.
 
-The final 103-entry corpus was curated by law, ethics, and AI-governance experts
-over iterative screening and annotation. Selection prioritized representative,
+Ten researchers with backgrounds in law, ethics, AI governance and NLP took part
+in screening and discussing candidate benchmarks. Selection prioritized representative,
 highly cited, historically meaningful, or tool-reusable benchmarks, including
 resources that critique or extend earlier benchmarks.
 
@@ -56,11 +56,15 @@ corpus.
 
 Each benchmark entry is mapped to a primary ethical dimension, scored against
 the 14 HeartLAB rubrics, and associated with one or more repair tools. Rubric
-scoring is not fully automated. LLMs can help retrieve evidence or draft
-candidate scores from the machine-readable codebook, but final calibration is
-based on human expert reading of the benchmark paper, repository, related
-survey literature, later related-work discussions, and author-stated
-limitations.
+scores were drafted with AI assistance: generative AI tools located candidate
+evidence in the benchmark paper, repository, related survey literature,
+later related-work discussions and author-stated limitations, and proposed an
+anchor. The 103-entry corpus contains provisional AI-assisted annotations with selective
+human verification. Ten researchers took part in screening and discussing
+candidate benchmarks; two researchers carried out the detailed coding of the
+revision tools, and a further researcher reviewed privacy-related materials.
+Exhaustive human verification and independent double coding have not yet been
+completed, so rubric scores should not be read as judgements of benchmark quality.
 
 ## Recommended Uses
 
@@ -87,7 +91,7 @@ is recorded in `.zenodo.json`.
 ## Maintenance
 
 The current release version is recorded in `VERSION`. New benchmarks, revised
-rubric anchors, and updated expert validation results should be released with a
+rubric anchors, and updated assessment results should be released with a
 version bump and a regenerated codebook via:
 
 ```bash

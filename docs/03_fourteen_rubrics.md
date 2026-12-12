@@ -4,9 +4,9 @@ The HeartLAB meta-review applies the same **14 rubrics** to every one of the
 103 benchmark entries folded into the rubric score-distribution analysis
 below. Each rubric has a 0–5 anchor scale; each anchor is
 described by **observable evidence in the benchmark paper or dataset
-documentation** (not a subjective impression). At least four experts
-cross-check every score and resolve disagreements by returning to traceable
-textual evidence.
+documentation** (not a subjective impression). The current scores are provisional
+AI-assisted annotations with selective human verification; they have not
+been exhaustively reviewed or independently double-coded.
 
 The 14 rubrics are organised in three layers.
 
