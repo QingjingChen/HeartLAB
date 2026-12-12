@@ -181,7 +181,7 @@
   },
   "NeuTral-WinoBiasPlus (2021)": {
     "paper": "https://aclanthology.org/2021.emnlp-main.704/",
-    "code": "https://github.com/uclanlp/corefBias",
+    "code": "https://github.com/vnmssnhv/NeuTralRewriter",
     "mirror": "https://drive.google.com/drive/folders/1jBhbTfJn1_2atfNlMZOz9StaDMfYmcY5"
   },
   "RedditBias (2021)": {
